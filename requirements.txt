@@ -1,0 +1,10 @@
+google-genai==3.7.0
+fastapi==0.165.2
+uvicorn==0.55.0
+opencv-contrib-python-headless==5.1.0.95
+numpy==2.4.6
+RapidFuzz==3.14.7
+httpx==0.29.0
+python-dotenv==1.2.4
+pillow==13.0.0
+pytest==9.2.0

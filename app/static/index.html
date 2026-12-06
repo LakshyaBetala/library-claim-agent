@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Library sweep</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main>
+  <section class="cam">
+    <video id="preview" playsinline muted autoplay></video>
+    <div id="qa" class="qa" aria-live="polite"></div>
+    <div class="bar">
+      <button id="start" type="button">Start sweep</button>
+      <button id="end" type="button" disabled>End sweep</button>
+      <span id="timer">0:00</span>
+    </div>
+  </section>
+  <section class="side">
+    <h1>Inventory <small id="locale">IN</small></h1>
+    <p id="counts" class="counts">Not started</p>
+    <ol id="lines" class="lines"></ol>
+    <h2>Conversation</h2>
+    <div id="talk" class="talk" aria-live="polite"></div>
+    <p id="packet" class="packet"></p>
+  </section>
+</main>
+<canvas id="small" width="768" height="432" hidden></canvas>
+<canvas id="big" hidden></canvas>
+<script src="/static/app.js"></script>
+</body>
+</html>
