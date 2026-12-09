@@ -1,18 +1,21 @@
 # Architecture
 
 ```
- phone (browser, HTTPS)
-  ├─ mic PCM16 + 1 fps preview ──► /ws/live ──► Gemini Live ── voice, capture direction,
-  │                                    ▲         tools: set_locale, log_correction(t),
-  │                                    │               get_inventory, end_sweep
-  │                          [capture QA] notes, inventory, [packet ready] summary
-  └─ 2 fps full-res stills ──► /frame ──► frames/f_<ms>.jpg
-                                  ├─ QA: blur (Laplacian), glare, markers seen
-                                  └─ live reader (sample): spine read → Open Library → price
-                                     (fills the on-screen inventory and the cache)
+ phone (browser, HTTPS on the LAN)
+  └─ one WebSocket /ws/live, reconnects into the same sweep if dropped
+       ├─ mic PCM16 16 kHz ─────────────────────► Gemini Live ── voice, capture direction
+       ├─ 1 fps 1280 px frame ──┬───────────────►   (AI Studio key)  tools: set_locale,
+       │                        │                     log_correction(t), get_inventory, end_sweep
+       │                        └─► frames/f_<ms>.jpg   (saved off the socket's read loop, so a
+       │                              │                  slow frame can never stall keepalives)
+       │                              ├─ QA pool: blur (Laplacian), glare, markers seen
+       │                              └─ live reader (sample, after the locale is set):
+       │                                 spine read → Open Library → price → on-screen inventory
+       ◄── capture hints (≤ 1 per 20 s, never while the user talks), inventory, packet summary
 
- end_sweep ─► batch pipeline (pipeline/sweep.py)
+ End button (HTTP) or end_sweep tool ─► batch pipeline (pipeline/sweep.py), Vertex AI or AI Studio
    keyframes (sharpest per 0.6 s) → ArUco markers → SIFT/RANSAC chains (one per surface pan)
+   → at most 24 detection frames, preferring ones the live reader already paid for
    ├─ books:  spine boxes + verbatim text (VISION) → merge across frames in anchor coords
    │          → identify (Open Library, strict title+author match; every other legible view
    │            of the same spine must agree, or it goes to review) → price (retailer pages)
@@ -54,3 +57,14 @@ policyholder says it is a print.
 spoken. The batch maps that second to the frame, and "this one is a first edition" to the
 book nearest the centre of that frame. "Skip this shelf" maps to the whole chain (bookcase)
 the camera was on.
+
+**Speed and cost.** The packet must be ready within 5 minutes of the walk. Spine reads done live
+during the walk are cached by frame and reused; at most 24 frames go to vision after the walk;
+each distinct object is price-searched once and the sourced price reused for its repeat
+sightings; every network call has a timeout. The recorded sweep cost about USD 0.29 in batch
+model calls. Timings per stage are in `claim_packet.json` → `run.stages` and in `FAILURE_LOG.md`.
+
+**Without markers** (the recorded run) frames cannot be registered, so the same spine seen on
+two passes is two books; only identical legible spine text across passes is merged
+(`books.merge_across_chains`). Sizes and areas stay blank and go to review. This is the main
+thing to fix next.
