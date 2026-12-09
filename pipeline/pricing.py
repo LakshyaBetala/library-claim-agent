@@ -26,6 +26,7 @@ from pathlib import Path
 
 import httpx
 from rapidfuzz import fuzz
+from pipeline.fsutil import atomic_write
 
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                     "(KHTML, like Gecko) Chrome/131 Safari/537.36",
@@ -55,17 +56,17 @@ def fetch(url: str, cache_dir: Path, params: dict | None = None) -> Page | None:
     if path.exists():
         d = json.loads(path.read_text(encoding="utf-8"))
         return Page(d["url"], d["text"], d["retrieved_at"])
-    for attempt in range(3):
+    for attempt in range(2):  # a slow retailer must not hold the packet past the 5-minute bar
         try:
-            r = httpx.get(url, params=params, headers=UA, timeout=30, follow_redirects=True)
+            r = httpx.get(url, params=params, headers=UA, timeout=12, follow_redirects=True)
             if r.status_code == 404:
                 return None
             r.raise_for_status()
             page = Page(str(r.url), r.text, _now())
-            path.write_text(json.dumps(page.__dict__), encoding="utf-8")
+            atomic_write(path, json.dumps(page.__dict__), encoding="utf-8")
             return page
         except httpx.HTTPError:
-            time.sleep(2 * (attempt + 1))
+            time.sleep(1)
     return None
 
 
@@ -169,7 +170,7 @@ def bookchor_used(ident: dict, cache_dir: Path, isbns: list[str], ceiling: float
         found = re.findall(r'href="https://www\.bookchor\.com/book/([0-9X]{10,13})/([^"]*)"', search.text)
         hits = [i for i, slug in dict.fromkeys(found) if _title_ok(ident["title"], slug.replace("-", " "), loose=True)]
         isbns = _isbns(*isbns[:1], *hits, *isbns[1:])
-    for isbn in isbns[:5]:
+    for isbn in isbns[:2]:  # each try is a slow page; 5 tries per book missed the 5-minute bar
         page = fetch(f"https://www.bookchor.com/book/{isbn}/", cache_dir)
         if not page:
             continue

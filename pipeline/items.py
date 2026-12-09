@@ -20,6 +20,7 @@ from pathlib import Path
 from . import gemini, registration, scale
 from .books import to_px
 from .pricing import CURRENCY, _schema_offers, fetch
+from pipeline.fsutil import atomic_write
 
 CATEGORIES = ["shelving", "furniture", "lighting", "electronics", "appliance", "art", "portrait",
               "rug", "decor", "plant", "musical_instrument", "collectible", "textile", "other"]
@@ -58,9 +59,9 @@ def detect_items(frame_path: str | Path, cache_dir: Path) -> dict:
     cache = cache_dir / f"items_{Path(frame_path).stem}.json"
     if cache.exists():
         return json.loads(cache.read_text(encoding="utf-8"))
-    out = gemini.generate_json("items.detect", gemini.VISION_MODEL,
+    out = gemini.generate_json("items.detect", gemini.ITEMS_MODEL,
                                [gemini.image_part(frame_path), ITEM_PROMPT], ITEM_SCHEMA)
-    cache.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    atomic_write(cache, json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     return out
 
 

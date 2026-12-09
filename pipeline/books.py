@@ -10,6 +10,7 @@ design, colour or position, and an unreadable spine stays unidentified with its 
 from __future__ import annotations
 
 import json
+import re
 import statistics
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -19,6 +20,7 @@ import numpy as np
 from rapidfuzz import fuzz
 
 from . import gemini, registration, scale
+from pipeline.fsutil import atomic_write
 
 SPINE_SCHEMA = {
     "type": "object",
@@ -76,7 +78,7 @@ def detect_spines(frame_path: str | Path, cache_dir: Path) -> dict:
         return json.loads(cache.read_text(encoding="utf-8"))
     out = gemini.generate_json("books.detect", gemini.VISION_MODEL,
                                [gemini.image_part(frame_path), SPINE_PROMPT], SPINE_SCHEMA)
-    cache.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    atomic_write(cache, json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     return out
 
 
@@ -308,3 +310,25 @@ def spine_dimensions(book: Book) -> tuple[float | None, float | None]:
 def sharpness(img: np.ndarray) -> float:
     gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
     return float(cv2.Laplacian(gray, cv2.CV_64F).var())
+
+
+def merge_across_chains(books: list[Book]) -> list[Book]:
+    """Without markers the sweep splits into unregistered chains, so one spine seen on the way
+    along and again on the way back becomes two books (126 counted against 31 on a real sweep).
+    Across chains only, books whose legible spine text is identical after normalising (letters
+    and digits kept, so 'Volume I' and 'Volume II' stay apart) are the same book.
+    Unreadable spines are never merged."""
+    def key(b: Book) -> str:
+        return re.sub(r"[^a-z0-9]", "", b.best().det.get("spine_text", "").lower())
+    out: list[Book] = []
+    by_key: dict[str, Book] = {}
+    for b in books:
+        k = key(b)
+        first = by_key.get(k) if len(k) >= 8 else None
+        if first is not None and first.chain_idx != b.chain_idx:
+            first.obs.extend(b.obs)
+            continue
+        if len(k) >= 8 and k not in by_key:
+            by_key[k] = b
+        out.append(b)
+    return out

@@ -70,12 +70,12 @@ def fake_client(log):
 
 def test_live_resume_and_tools():
     log = []
-    real_client = S.gemini.client
-    S.gemini.client = lambda: fake_client(log)
+    real_client = S.gemini.live_client
+    S.gemini.live_client = lambda: fake_client(log)
     try:
         _run(log)
     finally:
-        S.gemini.client = real_client  # a leaked fake broke the packet test's item pricing
+        S.gemini.live_client = real_client  # a leaked fake broke the packet test's item pricing
 
 
 def _run(log):

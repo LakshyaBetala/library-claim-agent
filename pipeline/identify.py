@@ -15,6 +15,7 @@ import time
 
 import httpx
 from rapidfuzz import fuzz
+from pipeline.fsutil import atomic_write
 
 OL = "https://openlibrary.org"
 UA = {"User-Agent": "library-claim-agent/0.1 (take-home assignment)"}
@@ -49,7 +50,7 @@ def _cached_get(url: str, params: dict, cache_dir: Path) -> dict:
             time.sleep(2 * (attempt + 1))
     else:
         raise CatalogueUnavailable(str(last))
-    path.write_text(json.dumps(data), encoding="utf-8")
+    atomic_write(path, json.dumps(data), encoding="utf-8")
     return data
 
 

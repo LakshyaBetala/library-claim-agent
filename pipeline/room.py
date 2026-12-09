@@ -20,6 +20,7 @@ from pathlib import Path
 import numpy as np
 
 from . import gemini, scale
+from pipeline.fsutil import atomic_write
 
 SQFT = 10.7639
 
@@ -50,7 +51,7 @@ def point_corners(frame_path: str | Path, cache_dir: Path) -> dict:
         return json.loads(cache.read_text(encoding="utf-8"))
     out = gemini.generate_json("room.corners", gemini.SPATIAL_MODEL,
                                [gemini.image_part(frame_path), CORNER_PROMPT], CORNER_SCHEMA)
-    cache.write_text(json.dumps(out, indent=1), encoding="utf-8")
+    atomic_write(cache, json.dumps(out, indent=1), encoding="utf-8")
     return out
 
 

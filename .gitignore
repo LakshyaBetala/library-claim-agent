@@ -10,3 +10,6 @@ sweeps/*
 *.pyc
 .test_packet/
 .dbg/
+server.log
+*.tmp
+.lan/

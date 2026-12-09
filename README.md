@@ -34,6 +34,19 @@ Audit a packet against the brief's rules: `.venv/Scripts/python -m pipeline.audi
 (also runs on every packet; the result is in `claim_packet.json` → `audit` and at the foot of the report).
 Check the key and models on one photo before sweeping: `tools/smoke_models.py shelf.jpg wall.jpg`.
 
+## The test space, and what it does not cover
+
+The brief asks for 60+ books across 2 shelving units. The only shelving in my home is one
+wall cabinet with 31 books (3 with no readable cover, 6 small diaries), so the recorded sweep
+is that room: 17 x 12 x 9 ft by tape, 31 books, 9 non-book items. I had no printer for the
+markers that day, so the agent was told "no markers": sizes are left blank and sent to review
+instead of being guessed, and the room bars are scored against the tape anyway. The design does
+not depend on room size; I'm happy to run it on any shelf in the review call.
+
+Batch stages can run on Vertex AI (`VERTEX_PROJECT` in `.env`, signed in with the local
+`gcloud` user); the live voice session stays on `GOOGLE_API_KEY`. The free AI Studio tier ran
+out of grounded searches on recording day, which is why (see `FAILURE_LOG.md`, R3).
+
 ## Tests
 
 ```bash

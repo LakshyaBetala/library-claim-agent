@@ -6,7 +6,12 @@ let sweepId, ws, audioCtx, micNode, stream, t0, nextPlay = 0, playing = new Set(
 let lastAgent = null, lastUser = null;
 
 $("#start").onclick = start;
-$("#end").onclick = () => ws && ws.send(JSON.stringify({ type: "text", text: "I have covered the whole room. Please end the sweep." }));
+$("#end").onclick = async () => {
+  // Tell the agent so it can say goodbye, but end over HTTP too: the button must work even if the live socket dropped.
+  if (ws && ws.readyState === 1) ws.send(JSON.stringify({ type: "text", text: "I have covered the whole room. Please end the sweep." }));
+  await fetch(`/api/sweeps/${sweepId}/end`, { method: "POST" });
+  stopCapture(); say("sys", "Sweep ended. Building the claim packet..."); pollPacket();
+};
 
 async function start() {
   $("#start").disabled = true;
@@ -17,12 +22,19 @@ async function start() {
   $("#preview").srcObject = stream;
   sweepId = (await (await fetch("/api/sweeps", { method: "POST" })).json()).id;
   t0 = performance.now();
+  timers.push(setInterval(sendPreview, 1000), setInterval(tick, 1000));
+  startMic();
+  connect();
+  $("#end").disabled = false;
+}
+
+let ended = false;
+function connect() {
+  // The phone<->laptop tunnel drops long sockets; reconnect to the same sweep so the walk carries on.
   const proto = location.protocol === "https:" ? "wss" : "ws";
   ws = new WebSocket(`${proto}://${location.host}/ws/live/${sweepId}`);
   ws.onmessage = (e) => onMessage(JSON.parse(e.data));
-  ws.onclose = () => say("sys", "Live connection closed.");
-  ws.onopen = () => { startMic(); timers.push(setInterval(sendPreview, 1000), setInterval(uploadStill, 500), setInterval(tick, 1000)); };
-  $("#end").disabled = false;
+  ws.onclose = () => { if (!ended) { say("sys", "Reconnecting..."); setTimeout(connect, 1000); } };
 }
 
 function tick() {
@@ -51,24 +63,36 @@ function grab(canvas, width, quality) {
 }
 
 async function sendPreview() {
-  const blob = await grab($("#small"), 768, 0.6);
-  if (blob && ws.readyState === 1) ws.send(JSON.stringify({ type: "video", data: b64(await blob.arrayBuffer()) }));
+  // One image lane: the same 1 fps frame goes to the live agent and is saved as the pipeline's still.
+  const blob = await grab($("#small"), 1280, 0.75);
+  const ms = Math.round(performance.now() - t0);
+  if (blob && ws.readyState === 1) ws.send(JSON.stringify({ type: "video", still: true, ms, data: b64(await blob.arrayBuffer()) }));
 }
 
+let uploading = false;  // one still in flight at a time: a slow uplink otherwise queues uploads until they time out and starve the voice socket
 async function uploadStill() {
-  const v = $("#preview");
-  const blob = await grab($("#big"), Math.min(1920, v.videoWidth || 1920), 0.9);
-  if (!blob) return;
-  const ms = Math.round(performance.now() - t0);
-  const r = await fetch(`/api/sweeps/${sweepId}/frame`, { method: "POST", body: blob, headers: { "X-Sweep-Ms": String(ms), "Content-Type": "image/jpeg" } });
-  if (!r.ok) return;
-  const qa = await r.json();
+  if (uploading) return;
+  uploading = true;
+  try {
+    const v = $("#preview");
+    const blob = await grab($("#big"), Math.min(1600, v.videoWidth || 1600), 0.82);
+    if (!blob) return;
+    const ms = Math.round(performance.now() - t0);
+    const r = await fetch(`/api/sweeps/${sweepId}/frame`, { method: "POST", body: blob, headers: { "X-Sweep-Ms": String(ms), "Content-Type": "image/jpeg" } });
+    if (!r.ok) return;
+    showQa(await r.json());
+  } catch (e) { /* dropped upload: the next tick sends a fresh frame */ }
+  finally { uploading = false; }
+}
+
+function showQa(qa) {
   const box = $("#qa");
   box.textContent = qa.problem || ""; box.classList.toggle("on", !!qa.problem);
 }
 
 function onMessage(m) {
   if (m.type === "audio") return play(m.data);
+  if (m.type === "stillqa") return showQa(m);
   if (m.type === "interrupted") { playing.forEach((s) => s.stop()); playing.clear(); nextPlay = 0; return; }
   if (m.type === "transcript") return transcript(m);
   if (m.type === "inventory") return inventory(m);
@@ -109,7 +133,7 @@ function inventory(m) {
   }
 }
 
-function stopCapture() { timers.forEach(clearInterval); timers = []; $("#end").disabled = true; $("#qa").classList.remove("on"); }
+function stopCapture() { ended = true; timers.forEach(clearInterval); timers = []; $("#end").disabled = true; $("#qa").classList.remove("on"); }
 
 async function pollPacket() {
   for (let i = 0; i < 120; i++) {

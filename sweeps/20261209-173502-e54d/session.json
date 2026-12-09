@@ -1,0 +1,152 @@
+{
+ "id": "20261209-173502-e54d",
+ "captured_at": "2026-12-09T17:35:02+05:30",
+ "device": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+ "duration_s": 135,
+ "country": "IN",
+ "currency": "INR",
+ "corrections": [
+  {
+   "t_s": 60.7,
+   "kind": "other",
+   "text": "No numbered markers available, sizes will be left for review."
+  }
+ ],
+ "transcript": [
+  {
+   "t_s": 13.9,
+   "who": "user",
+   "text": "Hi, let's start the sweep."
+  },
+  {
+   "t_s": 13.91,
+   "who": "agent",
+   "text": "Hello! Before we begin, could you please let me know which country and currency we should use for the valuation?"
+  },
+  {
+   "t_s": 19.27,
+   "who": "user",
+   "text": "el es India and the currency is rupees."
+  },
+  {
+   "t_s": 29.22,
+   "who": "agent",
+   "text": "Great. Please walk the room once, slowly panning across every shelf at spine height from about an arm's length, then each wall from corner to corner. Ensure you use the numbered markers on each bookcase and wall."
+  },
+  {
+   "t_s": 46.91,
+   "who": "user",
+   "text": "darit"
+  },
+  {
+   "t_s": 46.91,
+   "who": "agent",
+   "text": "I see the cabinet. Please remember to attach a numbered marker to the front of the bookcase, and one on each wall."
+  },
+  {
+   "t_s": 66.54,
+   "who": "user",
+   "text": "We don't have a number marker right now, but I have some 20-25 books on the shelf. Let's go through this."
+  },
+  {
+   "t_s": 66.54,
+   "who": "agent",
+   "text": "I've noted that the numbered markers are unavailable, so we'll leave the sizes for review later. Please go ahead and show me the books on the shelf."
+  },
+  {
+   "t_s": 79.49,
+   "who": "user",
+   "text": "Yeah, so these are the books."
+  },
+  {
+   "t_s": 79.49,
+   "who": "agent",
+   "text": "I see 'A Master of Djinn' and 'Jivankala.' Could you show me the rest of the books on this shelf?"
+  },
+  {
+   "t_s": 93.9,
+   "who": "user",
+   "text": "OK."
+  },
+  {
+   "t_s": 93.9,
+   "who": "agent",
+   "text": "I can see 'Basic Electrical and Electronics Engineering' and 'Transforms and Partial Differential Equations'. Could you please pan to the right to show the rest of the books?"
+  },
+  {
+   "t_s": 109.15,
+   "who": "user",
+   "text": "Yes, I can."
+  },
+  {
+   "t_s": 109.15,
+   "who": "agent",
+   "text": "I see a variety of textbooks including Mathematics, Chemistry, and Physics. Are any of these books signed, first editions, or considered valuable?"
+  },
+  {
+   "t_s": 126.54,
+   "who": "user",
+   "text": "No, no, just the standard books. Please ignore the diaries which are on the top, right?"
+  },
+  {
+   "t_s": 126.54,
+   "who": "agent",
+   "text": "Understood, I will exclude the diaries from the valuation. Are you finished with this shelf, or are there more items to show me?"
+  },
+  {
+   "t_s": 135.04,
+   "who": "user",
+   "text": "just this much I think. That should be good."
+  },
+  {
+   "t_s": 178.71,
+   "who": "user",
+   "text": "So it ends the sweep automatically. And you get the result for everything that there is. Prices if it can identify all the books. And the total number of books which is 40 has exactly 40. And what it has identified. The sweep has been ended but the valuation of this entire thing. When will I get the report of the entire sweep?"
+  },
+  {
+   "t_s": 178.71,
+   "who": "agent",
+   "text": "It will be ready in just a few minutes. I will read back the summary to you as soon as it's finished."
+  },
+  {
+   "t_s": 192.14,
+   "who": "user",
+   "text": "Just going to go through the summary again."
+  },
+  {
+   "t_s": 192.14,
+   "who": "agent",
+   "text": "I'm keeping an eye on it for you. It's still processing, and I will let you know the moment the summary is ready for review."
+  },
+  {
+   "t_s": 248.71,
+   "who": "user",
+   "text": "So this is the entire sweep. Now for the summary, how many times, how many minutes should I be estimated?"
+  },
+  {
+   "t_s": 248.71,
+   "who": "agent",
+   "text": "It shouldn't be much longer now. I'm actively monitoring the status and will let you know the instant the summary packet is ready."
+  },
+  {
+   "t_s": 332.87,
+   "who": "user",
+   "text": "It takes around 5 minutes to do it. I'll just stop the recording for now."
+  },
+  {
+   "t_s": 332.87,
+   "who": "agent",
+   "text": "Understood, we can wait or pause until the summary is ready. I will let you know the moment the packet has been processed."
+  },
+  {
+   "t_s": 490.98,
+   "who": "user",
+   "text": "Is it ready?"
+  },
+  {
+   "t_s": 490.98,
+   "who": "agent",
+   "text": "It is still processing, but I am keeping a close watch and will alert you the instant it is ready."
+  }
+ ]
+}

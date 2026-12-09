@@ -20,6 +20,7 @@ import base64
 import contextlib
 import json
 import logging
+import os
 import threading
 import time
 import uuid
@@ -34,6 +35,7 @@ from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from google.genai import types
 
+from pipeline.fsutil import atomic_write
 from pipeline import books as B, gemini, identify, pricing, scale, sweep as SW
 from . import live_agent
 
@@ -43,7 +45,8 @@ SWEEPS.mkdir(exist_ok=True)
 log = logging.getLogger("live")
 app = FastAPI()
 app.mount("/static", StaticFiles(directory=ROOT / "app" / "static"), name="static")
-POOL = ThreadPoolExecutor(8)
+POOL = ThreadPoolExecutor(8)          # slow work: spine reads, identification, pricing
+FRAME_POOL = ThreadPoolExecutor(4)    # fast per-frame QA; never queued behind POOL
 
 BLUR_MIN = 60.0          # Laplacian variance on a 960 px copy; below this text is unreadable
 GLARE_MAX = 0.04         # share of blown-out pixels
@@ -52,6 +55,7 @@ GLARE_MAX = 0.04         # share of blown-out pixels
 class Sweep:
     def __init__(self, sid: str, device: str):
         self.id, self.dir = sid, SWEEPS / sid
+        self.locale_set = False
         (self.dir / "frames").mkdir(parents=True, exist_ok=True)
         (self.dir / "cache").mkdir(exist_ok=True)
         self.started = time.time()
@@ -75,7 +79,8 @@ class Sweep:
         return round(time.time() - self.started, 2)
 
     def save(self):
-        (self.dir / "session.json").write_text(json.dumps(self.session, indent=1), encoding="utf-8")
+        # write-then-rename: the batch pipeline reads this file while the live loop rewrites it
+        atomic_write(self.dir / "session.json", json.dumps(self.session, indent=1))
 
     def note(self, text: str):
         if self.loop and self.notes:
@@ -97,7 +102,8 @@ SESSIONS: dict[str, Sweep] = {}
 
 @app.get("/")
 def index():
-    return FileResponse(ROOT / "app" / "static" / "index.html")
+    # no-store: a phone that cached an old app.js kept using a removed upload path
+    return FileResponse(ROOT / "app" / "static" / "index.html", headers={"Cache-Control": "no-store"})
 
 
 @app.post("/api/sweeps")
@@ -116,10 +122,27 @@ async def frame(sid: str, request: Request):
     if not data.startswith(b"\xff\xd8") or len(data) > 8_000_000:
         raise HTTPException(400, "JPEG only")
     ms = int(request.headers.get("x-sweep-ms") or (time.time() - sw.started) * 1000)
+    return await save_still(sw, data, ms)
+
+
+async def save_still(sw: "Sweep", data: bytes, ms: int) -> dict:
+    """Write one still for the batch pipeline and run capture QA on it."""
     path = sw.dir / "frames" / f"f_{ms:07d}.jpg"
     path.write_bytes(data)
-    qa = await asyncio.get_running_loop().run_in_executor(POOL, check_frame, sw, path, ms / 1000)
-    return qa
+    return await asyncio.get_running_loop().run_in_executor(FRAME_POOL, check_frame, sw, path, ms / 1000)
+
+
+@app.post("/api/sweeps/{sid}/end")
+async def end(sid: str):
+    """The End button's own path, so a dropped live socket cannot leave a sweep unfinishable."""
+    sw = SESSIONS.get(sid)
+    if not sw:
+        raise HTTPException(404)
+    if not sw.ended:  # same three lines as the end_sweep tool; whichever arrives first wins
+        sw.ended = True
+        sw.session["duration_s"] = round(sw.t())
+        asyncio.get_running_loop().run_in_executor(None, finish, sw)
+    return {"ok": True}
 
 
 def check_frame(sw: Sweep, path: Path, t: float) -> dict:
@@ -134,7 +157,9 @@ def check_frame(sw: Sweep, path: Path, t: float) -> dict:
     markers = scale.detect_markers(img)
     sw.markers_seen.update(m.id for m in markers)
     problem = ""
-    if sharp < BLUR_MIN:
+    if not sw.locale_set:
+        pass  # conversation first: no capture nags or spine reads until country/currency are confirmed
+    elif sharp < BLUR_MIN:
         problem = "blurred: slow down"
     elif glare > GLARE_MAX:
         problem = "glare: tilt the phone a little"
@@ -144,6 +169,8 @@ def check_frame(sw: Sweep, path: Path, t: float) -> dict:
         sw.qa.append(qa)
         recent = sw.qa[-4:]
     # speak up only when a problem persists, not for one shaky frame
+    if not sw.locale_set:
+        return qa
     if problem and len(recent) >= 3 and all(r["problem"] == problem for r in recent[-3:]):
         sw.note(f"[capture QA] last three frames {problem}. Tell them in a few words.")
     # read spines on a sample while the user is still sweeping: feeds the live inventory and
@@ -214,6 +241,12 @@ async def live(ws: WebSocket, sid: str):
         async with send_lock:
             await ws.send_text(json.dumps(msg))
 
+    async def still_and_reply(data: bytes, ms: int):
+        try:
+            await send({"type": "stillqa", **(await save_still(sw, data, ms))})
+        except Exception as exc:
+            log.warning("still failed: %s", exc)
+
     async def from_browser():
         while True:
             m = json.loads(await ws.receive_text())
@@ -221,6 +254,14 @@ async def live(ws: WebSocket, sid: str):
                 state["closed"] = True
                 await inbox.put(m)
                 return
+            if m.get("type") == "video" and m.get("still") and not sw.ended:
+                # Stills ride the live socket: on a weak phone uplink, separate HTTP uploads failed
+                # (502 of 505 in one sweep) and starved this socket until it dropped.
+                data = base64.b64decode(m["data"])
+                if data.startswith(b"\xff\xd8"):
+                    # never await frame work here: this loop is the socket's only reader, and while it
+                    # waits the browser's keepalive pongs go unread and the socket dies (1011)
+                    asyncio.create_task(still_and_reply(data, int(m.get("ms") or sw.t() * 1000)))
             if inbox.full():           # a stalled session must not grow memory: drop oldest media
                 with contextlib.suppress(asyncio.QueueEmpty):
                     inbox.get_nowait()
@@ -232,6 +273,7 @@ async def live(ws: WebSocket, sid: str):
             cc = args.get("country_code", "IN").upper()[:2]
             sw.session.update(country=cc, currency=pricing.CURRENCY.get(cc, args.get("currency", "")))
             res = {"ok": True, "country": cc, "currency": sw.session["currency"]}
+            sw.locale_set = True
         elif fc.name == "log_correction":
             c = {"t_s": sw.t(), "kind": args.get("kind", "other"), "text": args.get("text", "")}
             sw.session["corrections"].append(c)
@@ -278,9 +320,14 @@ async def live(ws: WebSocket, sid: str):
                 await send({"type": "progress", "text": text[13:]})
                 continue
             key = text[:40]
-            if time.time() - last.get(key, 0) < 10:      # never nag about the same thing
+            now = time.time()
+            if now - last.get(key, 0) < 10:      # never nag about the same thing
                 continue
-            last[key] = time.time()
+            # a note forces a spoken reply: at most one every 20 s, and never while the user is
+            # talking or was just talking, or the agent talks over them
+            if now - last.get("__any__", 0) < 20 or now - state.get("user_at", 0) < 6:
+                continue
+            last[key] = last["__any__"] = now
             await send({"type": "qa", "text": text})
             await session.send_client_content(turns=types.Content(role="user", parts=[types.Part(text=text)]), turn_complete=True)
 
@@ -298,6 +345,8 @@ async def live(ws: WebSocket, sid: str):
                 sc = r.server_content
                 if not sc:
                     continue
+                if sc.input_transcription and sc.input_transcription.text:
+                    state["user_at"] = time.time()
                 for who, tr in (("user", sc.input_transcription), ("agent", sc.output_transcription)):
                     if tr and tr.text:
                         pending[who] += tr.text
@@ -321,9 +370,17 @@ async def live(ws: WebSocket, sid: str):
     try:
         while not state["closed"] and not reader.done():
             try:
-                async with gemini.client().aio.live.connect(model=live_agent.LIVE_MODEL,
+                async with gemini.live_client().aio.live.connect(model=live_agent.LIVE_MODEL,
                                                             config=live_agent.config(state["handle"])) as session:
                     await send({"type": "ready", "model": live_agent.LIVE_MODEL, "resumed": bool(state["handle"])})
+                    if not state["handle"] and sw.session["transcript"]:
+                        # the phone reconnected to a sweep already in progress (tunnels drop long
+                        # sockets): a fresh model session must pick up, not greet the user again
+                        await session.send_client_content(turns={"role": "user", "parts": [{"text": (
+                            f"[system] The connection was restored mid-sweep. You already greeted the user"
+                            f"{' and the country is ' + sw.session['country'] + ', currency ' + sw.session['currency'] if sw.locale_set else ''}. "
+                            "Do NOT greet or ask for the country again. Say nothing now; just keep directing the capture.")}]},
+                            turn_complete=False)
                     attempts = 0
                     tasks = [asyncio.create_task(c(session)) for c in (to_model, notes, from_model)]
                     done, rest = await asyncio.wait(tasks + [reader], return_when=asyncio.FIRST_COMPLETED)

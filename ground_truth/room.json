@@ -1,7 +1,10 @@
 {
-  "true_book_count": null,
-  "length_m": null, "width_m": null, "height_m": null,
+  "true_book_count": 31,
+  "length_m": 5.18, "width_m": 3.66, "height_m": 2.74,
+  "length_ft": 17, "width_ft": 12, "height_ft": 9,
+  "bookcase_inner_w_m": 0.91, "bookcase_inner_h_m": 0.52,
   "openings_note": "doors/windows not subtracted, matching the packet's gross wall area",
-  "measured_with": "tape measure",
-  "measured_on": ""
+  "measured_with": "tape measure (taken in feet, converted at 0.3048 m/ft)",
+  "book_count_note": "31 books: 3 with no readable title (no cover), 6 small diaries/booklets with titles, the rest school and college textbooks. One wall-mounted cabinet, not two units: the only shelving in the house.",
+  "measured_on": "2026-12-09"
 }

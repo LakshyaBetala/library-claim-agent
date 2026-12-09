@@ -11,6 +11,7 @@ totals and the review queue are all computed here.
 from __future__ import annotations
 
 import datetime as dt
+import copy
 import json
 import re
 import statistics
@@ -81,6 +82,23 @@ def detection_frames(chain, frames, cached: set[str] = frozenset(), overlap: flo
     return sorted(set(keep))
 
 
+# Without markers frames can't be registered, so every keyframe becomes a detection frame
+# (a 3-minute sweep gave ~140 and the packet missed the 5-minute bar). Cap it.
+MAX_DETECT = int(__import__('os').getenv('MAX_DETECT_FRAMES', '24'))
+
+
+def cap_detection(det_idx: list[int], frames, cached: set[str], cap: int) -> list[int]:
+    """Keep frames already read live (free), then fill evenly across the rest of the sweep."""
+    if len(det_idx) <= cap:
+        return det_idx
+    free = [i for i in det_idx if Path(frames[i].path).stem in cached][:cap]
+    taken = set(free)
+    rest = [i for i in det_idx if i not in taken]
+    need = cap - len(free)
+    picked = [rest[int(k * len(rest) / need)] for k in range(need)] if need > 0 else []
+    return sorted(taken | set(picked))
+
+
 def run(sweep: Path, log=print) -> dict:
     t0 = time.monotonic()
     session = json.loads((sweep / "session.json").read_text(encoding="utf-8"))
@@ -94,6 +112,7 @@ def run(sweep: Path, log=print) -> dict:
 
     cached = {p.stem[len("spines_"):] for p in cache.glob("spines_*.json")}
     det_idx = sorted({fi for c in chains for fi in detection_frames(c, frames, cached)})
+    det_idx = cap_detection(det_idx, frames, cached, MAX_DETECT)
     log(f"{len(det_idx)} detection frames, {sum(Path(frames[i].path).stem in cached for i in det_idx)} already read live")
     wall_chains = [c for c in chains if "wall" in c.by_kind]
     with ThreadPoolExecutor(WORKERS) as ex:
@@ -107,6 +126,7 @@ def run(sweep: Path, log=print) -> dict:
     log(f"detections done at {time.monotonic() - t0:.0f}s")
 
     books = B.merge_books(frames, chains, spines, load=lambda f: cv2.imread(f.path))
+    books = B.merge_across_chains(books)
     B.refine_thickness(books, chains, frames)
     corrections = session.get("corrections", [])
     excluded_chains = _excluded_chains(corrections, frames, chains)
@@ -125,9 +145,16 @@ def run(sweep: Path, log=print) -> dict:
     log(f"identified/priced at {time.monotonic() - t0:.0f}s")
 
     found_items = IT.merge_items(frames, chains, item_dets)
-    with ThreadPoolExecutor(WORKERS) as ex:
-        item_prices = list(ex.map(lambda it: IT.price_item(
-            it.det, country, cache, is_print=_art_said_print(it, corrections, frames)), found_items))
+    # Unregistered frames repeat the same object many times (73 searches, 290 s on one sweep):
+    # search once per distinct item and reuse that sourced price for its repeats.
+    keys = [_item_key(it.det, _art_said_print(it, corrections, frames)) for it in found_items]
+    first = {}
+    for it, k in zip(found_items, keys):
+        first.setdefault(k, it)
+    with ThreadPoolExecutor(max(WORKERS, 24)) as ex:
+        priced = dict(zip(first, ex.map(lambda it: IT.price_item(
+            it.det, country, cache, is_print=_art_said_print(it, corrections, frames)), first.values())))
+    item_prices = [copy.deepcopy(priced[k]) for k in keys]
 
     room_info, room_review = room.room_summary([w for w in walls if w])
     shelf_chains = [c for c in chains if "shelf" in c.by_kind and c not in excluded_chains]
@@ -205,6 +232,12 @@ def _book_notes(book, corrections, frames) -> list[str]:
         if d is not None and d < 0.08:
             out.append(f"policyholder said: {c.get('text', '')}")
     return out
+
+
+def _item_key(det: dict, is_print: bool) -> tuple:
+    """Same category + same wording + same brand = same object for pricing purposes."""
+    norm = lambda v: " ".join(str(v or "").lower().split())
+    return (norm(det.get("category")), norm(det.get("description")), norm(det.get("brand_model")), is_print)
 
 
 def _art_said_print(item, corrections, frames) -> bool:

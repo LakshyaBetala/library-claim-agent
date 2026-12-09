@@ -1,0 +1,6621 @@
+{
+ "sweep": {
+  "id": "20261209-173502-e54d",
+  "captured_at": "2026-12-09T17:35:02+05:30",
+  "device": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+  "duration_s": 135,
+  "country": "IN",
+  "currency": "INR"
+ },
+ "room": {
+  "length_m": null,
+  "width_m": null,
+  "height_m": null,
+  "floor_area_m2": null,
+  "wall_area_m2": null,
+  "shelved_wall_area_m2": 0.13,
+  "floor_area_ft2": null,
+  "wall_area_ft2": null,
+  "shelved_wall_area_ft2": 1.4,
+  "scale_method": "printed ArUco markers of known size (shelf IDs 0-19, wall IDs 20-39); planar homography per surface, propagated along registered frame chains",
+  "shape": "rectangle (opposite walls averaged)",
+  "walls_measured": [
+   {
+    "marker_id": 37,
+    "width_cm": null,
+    "height_cm": null,
+    "corner_frames": {},
+    "corner_spread_cm": {}
+   }
+  ],
+  "shelving_units": [
+   {
+    "marker_id": 17,
+    "area_m2": 0.13,
+    "shelf_run_m": 78.61,
+    "frames": 42
+   }
+  ],
+  "confidence": 0.0
+ },
+ "books": [
+  {
+   "id": "B001",
+   "shelf": "pan 2 / shelf 1",
+   "position": 1,
+   "frame_ref": "frames/f_0035079.jpg",
+   "frame_refs": [
+    "frames/f_0035079.jpg"
+   ],
+   "status": "identified",
+   "title": "Physics",
+   "author": "Aristotle",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 1.0,
+   "replacement_cost": {
+    "amount": 2257.05,
+    "currency": "INR",
+    "source": "AbeBooks (median of 10 cheapest new softcover listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Physics&an=Aristotle&sortby=17&n=100121501&bi=s",
+    "retrieved_at": "2026-12-09T12:05:48+00:00",
+    "converted": true,
+    "converted_from": {
+     "amount": 24.39,
+     "currency": "USD",
+     "rate": 92.54,
+     "rate_source": "Frankfurter (ECB) 2026-12-08",
+     "rate_url": "https://api.frankfurter.dev/v1/latest?from=USD&to=INR"
+    },
+    "listings_used": [
+     "30973807868",
+     "17095106796",
+     "32233365594",
+     "30046727098",
+     "31444611713",
+     "32243486276",
+     "17095106797",
+     "32169353767",
+     "30867726212",
+     "32421207568"
+    ]
+   },
+   "used_value": {
+    "amount": 1069.76,
+    "currency": "INR",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Physics&an=Aristotle&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:05:49+00:00",
+    "condition_assumed": "Good (median of 9 used copies graded asnew, fine, good, verygood)",
+    "converted": true,
+    "converted_from": {
+     "amount": 11.56,
+     "currency": "USD",
+     "rate": 92.54,
+     "rate_source": "Frankfurter (ECB) 2026-12-08",
+     "rate_url": "https://api.frankfurter.dev/v1/latest?from=USD&to=INR"
+    },
+    "listings_used": [
+     "31768293629",
+     "31890837003",
+     "32490248703",
+     "31884109282",
+     "30324813957",
+     "30281409877",
+     "32280281314",
+     "32459716268",
+     "31880223902"
+    ]
+   },
+   "spine_text_read": "PHYSICS",
+   "orientation": "upright",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL151632W matched spine title 'PHYSICS'",
+   "views": 1,
+   "crop_ref": "crops/B001.jpg"
+  },
+  {
+   "id": "B002",
+   "shelf": "pan 2 / shelf 1",
+   "position": 2,
+   "frame_ref": "frames/f_0035079.jpg",
+   "frame_refs": [
+    "frames/f_0035079.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "BIOLOGY",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'BIOLOGY'",
+   "views": 1,
+   "crop_ref": "crops/B002.jpg"
+  },
+  {
+   "id": "B003",
+   "shelf": "pan 2 / shelf 2",
+   "position": 1,
+   "frame_ref": "frames/f_0035079.jpg",
+   "frame_refs": [
+    "frames/f_0035079.jpg"
+   ],
+   "status": "needs_appraisal",
+   "title": "Chemistry",
+   "author": "Theodore L. Brown, H. Eugene Lemay",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.6,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "CHEMISTRY",
+   "orientation": "upright",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL15130687W matched spine title 'CHEMISTRY'",
+   "views": 1,
+   "crop_ref": "crops/B003.jpg"
+  },
+  {
+   "id": "B004",
+   "shelf": "pan 6 / shelf 1",
+   "position": 1,
+   "frame_ref": "frames/f_0051084.jpg",
+   "frame_refs": [
+    "frames/f_0051084.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "MAT",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'MAT'",
+   "views": 1,
+   "crop_ref": "crops/B004.jpg"
+  },
+  {
+   "id": "B005",
+   "shelf": "pan 6 / shelf 1",
+   "position": 2,
+   "frame_ref": "frames/f_0051084.jpg",
+   "frame_refs": [
+    "frames/f_0051084.jpg"
+   ],
+   "status": "identified",
+   "title": "Physics",
+   "author": "Aristotle",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 1.0,
+   "replacement_cost": {
+    "amount": 2257.05,
+    "currency": "INR",
+    "source": "AbeBooks (median of 10 cheapest new softcover listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Physics&an=Aristotle&sortby=17&n=100121501&bi=s",
+    "retrieved_at": "2026-12-09T12:05:48+00:00",
+    "converted": true,
+    "converted_from": {
+     "amount": 24.39,
+     "currency": "USD",
+     "rate": 92.54,
+     "rate_source": "Frankfurter (ECB) 2026-12-08",
+     "rate_url": "https://api.frankfurter.dev/v1/latest?from=USD&to=INR"
+    },
+    "listings_used": [
+     "30973807868",
+     "17095106796",
+     "32233365594",
+     "30046727098",
+     "31444611713",
+     "32243486276",
+     "17095106797",
+     "32169353767",
+     "30867726212",
+     "32421207568"
+    ]
+   },
+   "used_value": {
+    "amount": 1069.76,
+    "currency": "INR",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Physics&an=Aristotle&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:05:49+00:00",
+    "condition_assumed": "Good (median of 9 used copies graded asnew, fine, good, verygood)",
+    "converted": true,
+    "converted_from": {
+     "amount": 11.56,
+     "currency": "USD",
+     "rate": 92.54,
+     "rate_source": "Frankfurter (ECB) 2026-12-08",
+     "rate_url": "https://api.frankfurter.dev/v1/latest?from=USD&to=INR"
+    },
+    "listings_used": [
+     "31768293629",
+     "31890837003",
+     "32490248703",
+     "31884109282",
+     "30324813957",
+     "30281409877",
+     "32280281314",
+     "32459716268",
+     "31880223902"
+    ]
+   },
+   "spine_text_read": "XI PHYSICS",
+   "orientation": "upright",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL151632W matched spine title 'PHYSICS'",
+   "views": 1,
+   "crop_ref": "crops/B005.jpg"
+  },
+  {
+   "id": "B006",
+   "shelf": "pan 6 / shelf 1",
+   "position": 3,
+   "frame_ref": "frames/f_0051084.jpg",
+   "frame_refs": [
+    "frames/f_0051084.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "CHEMISTRY VOLUME - 1",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'CHEMISTRY VOLUME - 1'",
+   "views": 1,
+   "crop_ref": "crops/B006.jpg"
+  },
+  {
+   "id": "B007",
+   "shelf": "pan 6 / shelf 1",
+   "position": 4,
+   "frame_ref": "frames/f_0051084.jpg",
+   "frame_refs": [
+    "frames/f_0051084.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "PHYSICS VOLUME - 1",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'PHYSICS VOLUME - 1'",
+   "views": 1,
+   "crop_ref": "crops/B007.jpg"
+  },
+  {
+   "id": "B008",
+   "shelf": "pan 6 / shelf 1",
+   "position": 5,
+   "frame_ref": "frames/f_0051084.jpg",
+   "frame_refs": [
+    "frames/f_0051084.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "OMPUTER SCIENCE",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'OMPUTER SCIENCE'",
+   "views": 1,
+   "crop_ref": "crops/B008.jpg"
+  },
+  {
+   "id": "B009",
+   "shelf": "pan 6 / shelf 1",
+   "position": 6,
+   "frame_ref": "frames/f_0051084.jpg",
+   "frame_refs": [
+    "frames/f_0051084.jpg"
+   ],
+   "status": "identified",
+   "title": "Physics",
+   "author": "Aristotle",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 1.0,
+   "replacement_cost": {
+    "amount": 2257.05,
+    "currency": "INR",
+    "source": "AbeBooks (median of 10 cheapest new softcover listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Physics&an=Aristotle&sortby=17&n=100121501&bi=s",
+    "retrieved_at": "2026-12-09T12:05:48+00:00",
+    "converted": true,
+    "converted_from": {
+     "amount": 24.39,
+     "currency": "USD",
+     "rate": 92.54,
+     "rate_source": "Frankfurter (ECB) 2026-12-08",
+     "rate_url": "https://api.frankfurter.dev/v1/latest?from=USD&to=INR"
+    },
+    "listings_used": [
+     "30973807868",
+     "17095106796",
+     "32233365594",
+     "30046727098",
+     "31444611713",
+     "32243486276",
+     "17095106797",
+     "32169353767",
+     "30867726212",
+     "32421207568"
+    ]
+   },
+   "used_value": {
+    "amount": 1069.76,
+    "currency": "INR",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Physics&an=Aristotle&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:05:49+00:00",
+    "condition_assumed": "Good (median of 9 used copies graded asnew, fine, good, verygood)",
+    "converted": true,
+    "converted_from": {
+     "amount": 11.56,
+     "currency": "USD",
+     "rate": 92.54,
+     "rate_source": "Frankfurter (ECB) 2026-12-08",
+     "rate_url": "https://api.frankfurter.dev/v1/latest?from=USD&to=INR"
+    },
+    "listings_used": [
+     "31768293629",
+     "31890837003",
+     "32490248703",
+     "31884109282",
+     "30324813957",
+     "30281409877",
+     "32280281314",
+     "32459716268",
+     "31880223902"
+    ]
+   },
+   "spine_text_read": "PHYSICS",
+   "orientation": "upright",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL151632W matched spine title 'PHYSICS'",
+   "views": 1,
+   "crop_ref": "crops/B009.jpg"
+  },
+  {
+   "id": "B010",
+   "shelf": "pan 6 / shelf 1",
+   "position": 7,
+   "frame_ref": "frames/f_0051084.jpg",
+   "frame_refs": [
+    "frames/f_0051084.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "ctronics",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'ctronics'",
+   "views": 1,
+   "crop_ref": "crops/B010.jpg"
+  },
+  {
+   "id": "B011",
+   "shelf": "pan 8 / shelf 1",
+   "position": 1,
+   "frame_ref": "frames/f_0053088.jpg",
+   "frame_refs": [
+    "frames/f_0053088.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "jiyaankala",
+   "orientation": "leaning",
+   "id_evidence": "no catalogue match above 88 for 'jiyaankala'",
+   "views": 1,
+   "crop_ref": "crops/B011.jpg"
+  },
+  {
+   "id": "B012",
+   "shelf": "pan 9 / shelf 1",
+   "position": 1,
+   "frame_ref": "frames/f_0054078.jpg",
+   "frame_refs": [
+    "frames/f_0054078.jpg",
+    "frames/f_0055080.jpg"
+   ],
+   "status": "identified",
+   "title": "A Master of Djinn",
+   "author": "P. Djèlí Clark, Rebeca Cardeñoso",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 1.0,
+   "replacement_cost": {
+    "amount": 1295.56,
+    "currency": "INR",
+    "source": "AbeBooks (median of 10 cheapest new softcover listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Master+of+Djinn&an=P.+Dj%C3%A8l%C3%AD+Clark&sortby=17&n=100121501&bi=s",
+    "retrieved_at": "2026-12-09T12:06:08+00:00",
+    "converted": true,
+    "converted_from": {
+     "amount": 14.0,
+     "currency": "USD",
+     "rate": 92.54,
+     "rate_source": "Frankfurter (ECB) 2026-12-08",
+     "rate_url": "https://api.frankfurter.dev/v1/latest?from=USD&to=INR"
+    },
+    "listings_used": [
+     "30987497801",
+     "31528300796",
+     "31479223190",
+     "31161231971",
+     "32368209576",
+     "31249582509",
+     "30982449343",
+     "32233724492",
+     "30986354307",
+     "31002490942"
+    ]
+   },
+   "used_value": {
+    "amount": 878.2,
+    "currency": "INR",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Master+of+Djinn&an=P.+Dj%C3%A8l%C3%AD+Clark&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:06:09+00:00",
+    "condition_assumed": "Good (median of 24 used copies graded asnew, fair, fine, good, verygood)",
+    "converted": true,
+    "converted_from": {
+     "amount": 9.49,
+     "currency": "USD",
+     "rate": 92.54,
+     "rate_source": "Frankfurter (ECB) 2026-12-08",
+     "rate_url": "https://api.frankfurter.dev/v1/latest?from=USD&to=INR"
+    },
+    "listings_used": [
+     "30988134428",
+     "32482626844",
+     "32543119824",
+     "31297430578",
+     "32014075577",
+     "31161223865",
+     "31249581615",
+     "31002642063",
+     "32525390318",
+     "31248583723",
+     "32570141454",
+     "32479044776",
+     "31860173779",
+     "31599806975",
+     "32563529243",
+     "32562836991",
+     "32527820248",
+     "32499667390",
+     "32572266022",
+     "32573023905",
+     "32525555903",
+     "32551779175",
+     "32567827103",
+     "32145958274"
+    ]
+   },
+   "spine_text_read": "A Master of Djinn P. Djeli Clark",
+   "orientation": "upright",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL22425740W matched spine title 'A Master of Djinn'",
+   "views": 2,
+   "crop_ref": "crops/B012.jpg"
+  },
+  {
+   "id": "B013",
+   "shelf": "pan 9 / shelf 1",
+   "position": 2,
+   "frame_ref": "frames/f_0054078.jpg",
+   "frame_refs": [
+    "frames/f_0054078.jpg",
+    "frames/f_0055080.jpg",
+    "frames/f_0058084.jpg",
+    "frames/f_0060160.jpg",
+    "frames/f_0078086.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "Jivankalä",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'Jivankalä'",
+   "views": 5,
+   "crop_ref": "crops/B013.jpg"
+  },
+  {
+   "id": "B014",
+   "shelf": "pan 9 / shelf 1",
+   "position": 3,
+   "frame_ref": "frames/f_0055080.jpg",
+   "frame_refs": [
+    "frames/f_0054078.jpg",
+    "frames/f_0055080.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "Jīvankalä",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'Jīvankalä'",
+   "views": 2,
+   "crop_ref": "crops/B014.jpg"
+  },
+  {
+   "id": "B015",
+   "shelf": "pan 9 / shelf 1",
+   "position": 4,
+   "frame_ref": "frames/f_0054078.jpg",
+   "frame_refs": [
+    "frames/f_0054078.jpg",
+    "frames/f_0055080.jpg",
+    "frames/f_0091094.jpg",
+    "frames/f_0092084.jpg"
+   ],
+   "status": "identified",
+   "title": "The War of the Worlds",
+   "author": "H. G. Wells",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 1.0,
+   "replacement_cost": {
+    "amount": 153.0,
+    "currency": "INR",
+    "source": "Bookswagon (new, sale price)",
+    "url": "https://www.bookswagon.com/book/war-worlds-h-g-wells/9788175992825",
+    "retrieved_at": "2026-12-09T12:06:35+00:00",
+    "converted": false,
+    "edition_isbn": "9788175992825",
+    "list_price": "199",
+    "availability": "Available",
+    "search_url": "https://www.bookswagon.com/search-books/war-of-the-worlds-h-g-wells"
+   },
+   "used_value": {
+    "amount": 95.0,
+    "currency": "INR",
+    "source": "Bookchor (used)",
+    "url": "https://www.bookchor.com/book/9780439800990/",
+    "retrieved_at": "2026-12-09T12:06:37+00:00",
+    "condition_assumed": "Good (Bookchor grade)",
+    "converted": false,
+    "edition_isbn": "9780439800990"
+   },
+   "spine_text_read": "THE WAR OF THE WORLDS H. G. WELLS",
+   "orientation": "upright",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL52114W matched spine title 'The War of the Worlds'",
+   "views": 4,
+   "crop_ref": "crops/B015.jpg"
+  },
+  {
+   "id": "B016",
+   "shelf": "pan 9 / shelf 1",
+   "position": 5,
+   "frame_ref": "frames/f_0054078.jpg",
+   "frame_refs": [
+    "frames/f_0054078.jpg",
+    "frames/f_0055080.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "BASIC ELECTRICAL AND NICS ENGINEERING Muthusubramanian Salivahanan Mc Graw Hill Education",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'Basic Electrical and Electronics Engineering'",
+   "views": 2,
+   "crop_ref": "crops/B016.jpg"
+  },
+  {
+   "id": "B017",
+   "shelf": "pan 9 / shelf 1",
+   "position": 8,
+   "frame_ref": "frames/f_0054078.jpg",
+   "frame_refs": [
+    "frames/f_0054078.jpg",
+    "frames/f_0055080.jpg",
+    "frames/f_0078086.jpg",
+    "frames/f_0082076.jpg",
+    "frames/f_0088095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "Transforms and Partial Differential Equations Third Edition Veerarajan Mc Graw Hill Education",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'Transforms and Partial Differential Equations'",
+   "views": 5,
+   "crop_ref": "crops/B017.jpg"
+  },
+  {
+   "id": "B018",
+   "shelf": "pan 9 / shelf 1",
+   "position": 6,
+   "frame_ref": "frames/f_0054078.jpg",
+   "frame_refs": [
+    "frames/f_0054078.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "8 தமரம்லல் தொலைக் காட்சித் தொடர்புப் பொறியியல் - 2020",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'தமரம்லல் தொலைக் காட்சித் தொடர்புப் பொறியியல் - 2020'",
+   "views": 1,
+   "crop_ref": "crops/B018.jpg"
+  },
+  {
+   "id": "B019",
+   "shelf": "pan 9 / shelf 1",
+   "position": 7,
+   "frame_ref": "frames/f_0055080.jpg",
+   "frame_refs": [
+    "frames/f_0054078.jpg",
+    "frames/f_0055080.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "வளரும் அறிவியல்",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'வளரும் அறிவியல்'",
+   "views": 2,
+   "crop_ref": "crops/B019.jpg"
+  },
+  {
+   "id": "B020",
+   "shelf": "pan 10 / shelf 2",
+   "position": 1,
+   "frame_ref": "frames/f_0058084.jpg",
+   "frame_refs": [
+    "frames/f_0057140.jpg",
+    "frames/f_0058084.jpg"
+   ],
+   "status": "identified",
+   "title": "A Master of Djinn",
+   "author": "P. Djèlí Clark, Rebeca Cardeñoso",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 1.0,
+   "replacement_cost": {
+    "amount": 1295.56,
+    "currency": "INR",
+    "source": "AbeBooks (median of 10 cheapest new softcover listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Master+of+Djinn&an=P.+Dj%C3%A8l%C3%AD+Clark&sortby=17&n=100121501&bi=s",
+    "retrieved_at": "2026-12-09T12:06:08+00:00",
+    "converted": true,
+    "converted_from": {
+     "amount": 14.0,
+     "currency": "USD",
+     "rate": 92.54,
+     "rate_source": "Frankfurter (ECB) 2026-12-08",
+     "rate_url": "https://api.frankfurter.dev/v1/latest?from=USD&to=INR"
+    },
+    "listings_used": [
+     "30987497801",
+     "31528300796",
+     "31479223190",
+     "31161231971",
+     "32368209576",
+     "31249582509",
+     "30982449343",
+     "32233724492",
+     "30986354307",
+     "31002490942"
+    ]
+   },
+   "used_value": {
+    "amount": 878.2,
+    "currency": "INR",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Master+of+Djinn&an=P.+Dj%C3%A8l%C3%AD+Clark&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:06:09+00:00",
+    "condition_assumed": "Good (median of 24 used copies graded asnew, fair, fine, good, verygood)",
+    "converted": true,
+    "converted_from": {
+     "amount": 9.49,
+     "currency": "USD",
+     "rate": 92.54,
+     "rate_source": "Frankfurter (ECB) 2026-12-08",
+     "rate_url": "https://api.frankfurter.dev/v1/latest?from=USD&to=INR"
+    },
+    "listings_used": [
+     "30988134428",
+     "32482626844",
+     "32543119824",
+     "31297430578",
+     "32014075577",
+     "31161223865",
+     "31249581615",
+     "31002642063",
+     "32525390318",
+     "31248583723",
+     "32570141454",
+     "32479044776",
+     "31860173779",
+     "31599806975",
+     "32563529243",
+     "32562836991",
+     "32527820248",
+     "32499667390",
+     "32572266022",
+     "32573023905",
+     "32525555903",
+     "32551779175",
+     "32567827103",
+     "32145958274"
+    ]
+   },
+   "spine_text_read": "A Master of Djinn P. Djèli Clark",
+   "orientation": "upright",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL22425740W matched spine title 'A Master of Djinn'",
+   "views": 2,
+   "crop_ref": "crops/B020.jpg"
+  },
+  {
+   "id": "B021",
+   "shelf": "pan 10 / shelf 2",
+   "position": 2,
+   "frame_ref": "frames/f_0057140.jpg",
+   "frame_refs": [
+    "frames/f_0057140.jpg"
+   ],
+   "status": "identified",
+   "title": "The man who fell in love with the moon",
+   "author": "Tom Spanbauer",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.6,
+   "replacement_cost": {
+    "amount": 1029.0,
+    "currency": "INR",
+    "source": "Bookswagon (new, sale price)",
+    "url": "https://www.bookswagon.com/book/man-who-fell-in-love/9781529110739",
+    "retrieved_at": "2026-12-09T12:06:08+00:00",
+    "converted": false,
+    "edition_isbn": "9781529110739",
+    "list_price": "1391",
+    "availability": "International Edition",
+    "search_url": "https://www.bookswagon.com/search-books/man-who-fell-in-love-with-the-moon-tom-spanbauer"
+   },
+   "used_value": {
+    "amount": 729.22,
+    "currency": "INR",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=man+who+fell+in+love+with+the+moon&an=Tom+Spanbauer&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:06:13+00:00",
+    "condition_assumed": "Good (median of 6 used copies graded fine, good, verygood)",
+    "converted": true,
+    "converted_from": {
+     "amount": 7.88,
+     "currency": "USD",
+     "rate": 92.54,
+     "rate_source": "Frankfurter (ECB) 2026-12-08",
+     "rate_url": "https://api.frankfurter.dev/v1/latest?from=USD&to=INR"
+    },
+    "listings_used": [
+     "30695746555",
+     "31897484527",
+     "30572003349",
+     "32074491460",
+     "32349080971",
+     "30696552482"
+    ]
+   },
+   "spine_text_read": "THE MAN WHO FELL IN LOVE WITH THE MOON",
+   "orientation": "upright",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL4084794W matched spine title 'THE MAN WHO FELL IN LOVE WITH THE MOON'",
+   "views": 1,
+   "crop_ref": "crops/B021.jpg"
+  },
+  {
+   "id": "B022",
+   "shelf": "pan 10 / shelf 2",
+   "position": 3,
+   "frame_ref": "frames/f_0058084.jpg",
+   "frame_refs": [
+    "frames/f_0057140.jpg",
+    "frames/f_0058084.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "BASIC ELECTRICAL AND ELECTRONICS ENGINEERING Muthusubramanian Salivahanan",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'Basic Electrical and Electronics Engineering'",
+   "views": 2,
+   "crop_ref": "crops/B022.jpg"
+  },
+  {
+   "id": "B023",
+   "shelf": "pan 10 / shelf 2",
+   "position": 5,
+   "frame_ref": "frames/f_0057140.jpg",
+   "frame_refs": [
+    "frames/f_0057140.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "Foundation of Data Structures",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'Foundation of Data Structures'",
+   "views": 1,
+   "crop_ref": "crops/B023.jpg"
+  },
+  {
+   "id": "B024",
+   "shelf": "pan 10 / shelf 2",
+   "position": 7,
+   "frame_ref": "frames/f_0057140.jpg",
+   "frame_refs": [
+    "frames/f_0057140.jpg"
+   ],
+   "status": "identified",
+   "title": "Programming in ANSI C",
+   "author": "E. Balagurusamy",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 1.0,
+   "replacement_cost": {
+    "amount": 573.0,
+    "currency": "INR",
+    "source": "Bookswagon (new, sale price)",
+    "url": "https://www.bookswagon.com/book/programming-in-ansi-c-9th/9789355326720",
+    "retrieved_at": "2026-12-09T12:06:10+00:00",
+    "converted": false,
+    "edition_isbn": "9789355326720",
+    "list_price": "725",
+    "availability": "Available",
+    "search_url": "https://www.bookswagon.com/search-books/programming-in-ansi-c-e-balagurusamy"
+   },
+   "used_value": {
+    "amount": 573.0,
+    "currency": "INR",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Programming+in+ANSI+C&an=E.+Balagurusamy&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:06:14+00:00",
+    "condition_assumed": "Good (median of 15 used copies graded fair, good, verygood)",
+    "converted": true,
+    "converted_from": {
+     "amount": 15.38,
+     "currency": "USD",
+     "rate": 92.54,
+     "rate_source": "Frankfurter (ECB) 2026-12-08",
+     "rate_url": "https://api.frankfurter.dev/v1/latest?from=USD&to=INR"
+    },
+    "capped_at_replacement": true,
+    "listings_used": [
+     "32326928900",
+     "31367047633",
+     "32033362070",
+     "32035295039",
+     "31941776079",
+     "32463498311",
+     "32544831208",
+     "32544823236",
+     "32427516419",
+     "32565069428",
+     "32475183366",
+     "32417986201",
+     "32521832950",
+     "32543007120",
+     "32573396051"
+    ]
+   },
+   "spine_text_read": "PROGRAMMING IN ANSI C",
+   "orientation": "upright",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL27275831W matched spine title 'PROGRAMMING IN ANSI C'",
+   "views": 1,
+   "crop_ref": "crops/B024.jpg"
+  },
+  {
+   "id": "B025",
+   "shelf": "pan 10 / shelf 2",
+   "position": 9,
+   "frame_ref": "frames/f_0082076.jpg",
+   "frame_refs": [
+    "frames/f_0057140.jpg",
+    "frames/f_0082076.jpg",
+    "frames/f_0088095.jpg"
+   ],
+   "status": "identified",
+   "title": "Mathematics",
+   "author": "McGraw-Hill",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 1.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "MATHEMATICS",
+   "orientation": "leaning",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL14996338W matched spine title 'MATHEMATICS'",
+   "views": 3,
+   "crop_ref": "crops/B025.jpg"
+  },
+  {
+   "id": "B026",
+   "shelf": "pan 10 / shelf 2",
+   "position": 8,
+   "frame_ref": "frames/f_0057140.jpg",
+   "frame_refs": [
+    "frames/f_0057140.jpg"
+   ],
+   "status": "identified",
+   "title": "Heinemann Mathematics",
+   "author": "Scottish Primary Mathematics Group",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.6,
+   "replacement_cost": {
+    "amount": 3386.04,
+    "currency": "INR",
+    "source": "AbeBooks (median of 10 cheapest new softcover listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Heinemann+Mathematics&an=Scottish+Primary+Mathematics+Group&sortby=17&n=100121501&bi=s",
+    "retrieved_at": "2026-12-09T12:06:15+00:00",
+    "converted": true,
+    "converted_from": {
+     "amount": 36.59,
+     "currency": "USD",
+     "rate": 92.54,
+     "rate_source": "Frankfurter (ECB) 2026-12-08",
+     "rate_url": "https://api.frankfurter.dev/v1/latest?from=USD&to=INR"
+    },
+    "listings_used": [
+     "1112352942",
+     "1112352940",
+     "19627804708",
+     "22777371802",
+     "19627791034",
+     "30105139536",
+     "30129027971",
+     "30108997797",
+     "30599331463",
+     "30113091002"
+    ]
+   },
+   "used_value": {
+    "amount": 459.0,
+    "currency": "INR",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Heinemann+Mathematics&an=Scottish+Primary+Mathematics+Group&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:06:16+00:00",
+    "condition_assumed": "Good (median of 8 used copies graded good, verygood)",
+    "converted": true,
+    "converted_from": {
+     "amount": 4.96,
+     "currency": "USD",
+     "rate": 92.54,
+     "rate_source": "Frankfurter (ECB) 2026-12-08",
+     "rate_url": "https://api.frankfurter.dev/v1/latest?from=USD&to=INR"
+    },
+    "listings_used": [
+     "31890800638",
+     "22518161565",
+     "32222073190",
+     "30955053609",
+     "17865911887",
+     "32014479380",
+     "32251770601",
+     "32537015815"
+    ]
+   },
+   "spine_text_read": "MATHEMATICS",
+   "orientation": "upright",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL8112804W matched spine title 'MATHEMATICS'",
+   "views": 1,
+   "crop_ref": "crops/B026.jpg"
+  },
+  {
+   "id": "B027",
+   "shelf": "pan 10 / shelf 1",
+   "position": 1,
+   "frame_ref": "frames/f_0057140.jpg",
+   "frame_refs": [
+    "frames/f_0057140.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "",
+   "orientation": "flat",
+   "id_evidence": "spine not legible",
+   "views": 1,
+   "crop_ref": "crops/B027.jpg"
+  },
+  {
+   "id": "B028",
+   "shelf": "pan 10 / shelf 1",
+   "position": 2,
+   "frame_ref": "frames/f_0057140.jpg",
+   "frame_refs": [
+    "frames/f_0057140.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "",
+   "orientation": "flat",
+   "id_evidence": "spine not legible",
+   "views": 1,
+   "crop_ref": "crops/B028.jpg"
+  },
+  {
+   "id": "B029",
+   "shelf": "pan 10 / shelf 1",
+   "position": 3,
+   "frame_ref": "frames/f_0057140.jpg",
+   "frame_refs": [
+    "frames/f_0057140.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "",
+   "orientation": "flat",
+   "id_evidence": "spine not legible",
+   "views": 1,
+   "crop_ref": "crops/B029.jpg"
+  },
+  {
+   "id": "B030",
+   "shelf": "pan 10 / shelf 1",
+   "position": 5,
+   "frame_ref": "frames/f_0057140.jpg",
+   "frame_refs": [
+    "frames/f_0057140.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "",
+   "orientation": "flat",
+   "id_evidence": "spine not legible",
+   "views": 1,
+   "crop_ref": "crops/B030.jpg"
+  },
+  {
+   "id": "B031",
+   "shelf": "pan 10 / shelf 1",
+   "position": 4,
+   "frame_ref": "frames/f_0057140.jpg",
+   "frame_refs": [
+    "frames/f_0057140.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "",
+   "orientation": "flat",
+   "id_evidence": "spine not legible",
+   "views": 1,
+   "crop_ref": "crops/B031.jpg"
+  },
+  {
+   "id": "B032",
+   "shelf": "pan 10 / shelf 2",
+   "position": 4,
+   "frame_ref": "frames/f_0058084.jpg",
+   "frame_refs": [
+    "frames/f_0058084.jpg"
+   ],
+   "status": "identified",
+   "title": "War of the Worlds",
+   "author": "H. G. Wells",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 1.0,
+   "replacement_cost": {
+    "amount": 153.0,
+    "currency": "INR",
+    "source": "Bookswagon (new, sale price)",
+    "url": "https://www.bookswagon.com/book/war-worlds-h-g-wells/9788175992825",
+    "retrieved_at": "2026-12-09T12:06:35+00:00",
+    "converted": false,
+    "edition_isbn": "9788175992825",
+    "list_price": "199",
+    "availability": "Available",
+    "search_url": "https://www.bookswagon.com/search-books/war-of-the-worlds-h-g-wells"
+   },
+   "used_value": {
+    "amount": 95.0,
+    "currency": "INR",
+    "source": "Bookchor (used)",
+    "url": "https://www.bookchor.com/book/9780439800990/",
+    "retrieved_at": "2026-12-09T12:06:37+00:00",
+    "condition_assumed": "Good (Bookchor grade)",
+    "converted": false,
+    "edition_isbn": "9780439800990"
+   },
+   "spine_text_read": "WAR OF THE WORLDS H.G. WELLS",
+   "orientation": "upright",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL40390700W matched spine title 'War of the Worlds'",
+   "views": 1,
+   "crop_ref": "crops/B032.jpg"
+  },
+  {
+   "id": "B033",
+   "shelf": "pan 10 / shelf 2",
+   "position": 6,
+   "frame_ref": "frames/f_0058084.jpg",
+   "frame_refs": [
+    "frames/f_0058084.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "Transforms and Partial Differential Equations Third Edition Muthusubramanian Salivahanan",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'Transforms and Partial Differential Equations'",
+   "views": 1,
+   "crop_ref": "crops/B033.jpg"
+  },
+  {
+   "id": "B034",
+   "shelf": "pan 11 / shelf 2",
+   "position": 1,
+   "frame_ref": "frames/f_0060160.jpg",
+   "frame_refs": [
+    "frames/f_0060160.jpg",
+    "frames/f_0078086.jpg"
+   ],
+   "status": "identified",
+   "title": "A Master of Djinn",
+   "author": "P. Djèlí Clark, Rebeca Cardeñoso",
+   "edition": "orbit",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 1.0,
+   "replacement_cost": {
+    "amount": 1295.56,
+    "currency": "INR",
+    "source": "AbeBooks (median of 10 cheapest new softcover listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Master+of+Djinn&an=P.+Dj%C3%A8l%C3%AD+Clark&sortby=17&n=100121501&bi=s",
+    "retrieved_at": "2026-12-09T12:06:08+00:00",
+    "converted": true,
+    "converted_from": {
+     "amount": 14.0,
+     "currency": "USD",
+     "rate": 92.54,
+     "rate_source": "Frankfurter (ECB) 2026-12-08",
+     "rate_url": "https://api.frankfurter.dev/v1/latest?from=USD&to=INR"
+    },
+    "listings_used": [
+     "30987497801",
+     "31528300796",
+     "31479223190",
+     "31161231971",
+     "32368209576",
+     "31249582509",
+     "30982449343",
+     "32233724492",
+     "30986354307",
+     "31002490942"
+    ]
+   },
+   "used_value": {
+    "amount": 878.2,
+    "currency": "INR",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Master+of+Djinn&an=P.+Dj%C3%A8l%C3%AD+Clark&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:06:09+00:00",
+    "condition_assumed": "Good (median of 24 used copies graded asnew, fair, fine, good, verygood)",
+    "converted": true,
+    "converted_from": {
+     "amount": 9.49,
+     "currency": "USD",
+     "rate": 92.54,
+     "rate_source": "Frankfurter (ECB) 2026-12-08",
+     "rate_url": "https://api.frankfurter.dev/v1/latest?from=USD&to=INR"
+    },
+    "listings_used": [
+     "30988134428",
+     "32482626844",
+     "32543119824",
+     "31297430578",
+     "32014075577",
+     "31161223865",
+     "31249581615",
+     "31002642063",
+     "32525390318",
+     "31248583723",
+     "32570141454",
+     "32479044776",
+     "31860173779",
+     "31599806975",
+     "32563529243",
+     "32562836991",
+     "32527820248",
+     "32499667390",
+     "32572266022",
+     "32573023905",
+     "32525555903",
+     "32551779175",
+     "32567827103",
+     "32145958274"
+    ]
+   },
+   "spine_text_read": "A Master of Djinn P. Djèli Clark orbit",
+   "orientation": "leaning",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL22425740W matched spine title 'A Master of Djinn'; publisher 'orbit' read from spine (printing not determinable)",
+   "views": 2,
+   "crop_ref": "crops/B034.jpg"
+  },
+  {
+   "id": "B035",
+   "shelf": "pan 11 / shelf 2",
+   "position": 2,
+   "frame_ref": "frames/f_0082076.jpg",
+   "frame_refs": [
+    "frames/f_0078086.jpg",
+    "frames/f_0082076.jpg"
+   ],
+   "status": "identified",
+   "title": "Basic Electrical and Electronics Engineering",
+   "author": "B. R. PATIL",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 1.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "BASIC ELECTRICAL AND ELECTRONICS ENGINEERING Muthusubramanian Salivahanan McGraw Hill Education",
+   "orientation": "leaning",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL25617873W matched spine title 'BASIC ELECTRICAL AND ELECTRONICS ENGINEERING'",
+   "views": 2,
+   "crop_ref": "crops/B035.jpg"
+  },
+  {
+   "id": "B036",
+   "shelf": "pan 11 / shelf 2",
+   "position": 3,
+   "frame_ref": "frames/f_0088095.jpg",
+   "frame_refs": [
+    "frames/f_0078086.jpg",
+    "frames/f_0082076.jpg",
+    "frames/f_0088095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "BASIC ELECTRICAL AND ELECTRONICS ENGINEERING THE MAN OF THE WORLDS Muthusubramanian Salivahanan",
+   "orientation": "leaning",
+   "id_evidence": "no catalogue match above 88 for 'BASIC ELECTRICAL AND ELECTRONICS ENGINEERING THE MAN OF THE WORLDS'",
+   "views": 3,
+   "crop_ref": "crops/B036.jpg"
+  },
+  {
+   "id": "B037",
+   "shelf": "pan 11 / shelf 1",
+   "position": 5,
+   "frame_ref": "frames/f_0082076.jpg",
+   "frame_refs": [
+    "frames/f_0082076.jpg",
+    "frames/f_0088095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "",
+   "orientation": "flat",
+   "id_evidence": "spine not legible",
+   "views": 2,
+   "crop_ref": "crops/B037.jpg"
+  },
+  {
+   "id": "B038",
+   "shelf": "pan 11 / shelf 1",
+   "position": 6,
+   "frame_ref": "frames/f_0082076.jpg",
+   "frame_refs": [
+    "frames/f_0082076.jpg",
+    "frames/f_0088095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "",
+   "orientation": "flat",
+   "id_evidence": "spine not legible",
+   "views": 2,
+   "crop_ref": "crops/B038.jpg"
+  },
+  {
+   "id": "B039",
+   "shelf": "pan 11 / shelf 1",
+   "position": 3,
+   "frame_ref": "frames/f_0082076.jpg",
+   "frame_refs": [
+    "frames/f_0082076.jpg",
+    "frames/f_0088095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "मोक्षमाला",
+   "orientation": "flat",
+   "id_evidence": "no catalogue match above 88 for 'मोक्षमाला'",
+   "views": 2,
+   "crop_ref": "crops/B039.jpg"
+  },
+  {
+   "id": "B040",
+   "shelf": "pan 11 / shelf 1",
+   "position": 2,
+   "frame_ref": "frames/f_0082076.jpg",
+   "frame_refs": [
+    "frames/f_0082076.jpg",
+    "frames/f_0088095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "मोक्षमाला",
+   "orientation": "flat",
+   "id_evidence": "no catalogue match above 88 for 'मोक्षमाला'",
+   "views": 2,
+   "crop_ref": "crops/B040.jpg"
+  },
+  {
+   "id": "B041",
+   "shelf": "pan 11 / shelf 1",
+   "position": 4,
+   "frame_ref": "frames/f_0082076.jpg",
+   "frame_refs": [
+    "frames/f_0082076.jpg",
+    "frames/f_0088095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "जीवनकला",
+   "orientation": "flat",
+   "id_evidence": "no catalogue match above 88 for 'जीवनकला'",
+   "views": 2,
+   "crop_ref": "crops/B041.jpg"
+  },
+  {
+   "id": "B042",
+   "shelf": "pan 11 / shelf 1",
+   "position": 1,
+   "frame_ref": "frames/f_0082076.jpg",
+   "frame_refs": [
+    "frames/f_0082076.jpg",
+    "frames/f_0088095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "",
+   "orientation": "flat",
+   "id_evidence": "spine not legible",
+   "views": 2,
+   "crop_ref": "crops/B042.jpg"
+  },
+  {
+   "id": "B043",
+   "shelf": "pan 11 / shelf 2",
+   "position": 6,
+   "frame_ref": "frames/f_0082076.jpg",
+   "frame_refs": [
+    "frames/f_0082076.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "தமிழில் அறிவியல் கருத்தரங்கம் - 2020",
+   "orientation": "leaning",
+   "id_evidence": "no catalogue match above 88 for 'தமிழில் அறிவியல் கருத்தரங்கம் - 2020'",
+   "views": 1,
+   "crop_ref": "crops/B043.jpg"
+  },
+  {
+   "id": "B044",
+   "shelf": "pan 11 / shelf 2",
+   "position": 7,
+   "frame_ref": "frames/f_0082076.jpg",
+   "frame_refs": [
+    "frames/f_0082076.jpg",
+    "frames/f_0088095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "50550",
+   "orientation": "leaning",
+   "id_evidence": "no catalogue match above 88 for '50550'",
+   "views": 2,
+   "crop_ref": "crops/B044.jpg"
+  },
+  {
+   "id": "B045",
+   "shelf": "pan 11 / shelf 2",
+   "position": 8,
+   "frame_ref": "frames/f_0082076.jpg",
+   "frame_refs": [
+    "frames/f_0082076.jpg",
+    "frames/f_0088095.jpg"
+   ],
+   "status": "identified",
+   "title": "Mathematics",
+   "author": "McGraw-Hill",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 1.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "MATHEMATICS VOLUME 2",
+   "orientation": "leaning",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL14996338W matched spine title 'MATHEMATICS'",
+   "views": 2,
+   "crop_ref": "crops/B045.jpg"
+  },
+  {
+   "id": "B046",
+   "shelf": "pan 11 / shelf 2",
+   "position": 9,
+   "frame_ref": "frames/f_0082076.jpg",
+   "frame_refs": [
+    "frames/f_0082076.jpg",
+    "frames/f_0088095.jpg"
+   ],
+   "status": "needs_appraisal",
+   "title": "Chemistry",
+   "author": "Theodore L. Brown, H. Eugene Lemay",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 1.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "CHEMISTRY VOLU",
+   "orientation": "leaning",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL15130687W matched spine title 'CHEMISTRY'",
+   "views": 2,
+   "crop_ref": "crops/B046.jpg"
+  },
+  {
+   "id": "B047",
+   "shelf": "pan 11 / shelf 2",
+   "position": 10,
+   "frame_ref": "frames/f_0082076.jpg",
+   "frame_refs": [
+    "frames/f_0082076.jpg",
+    "frames/f_0088095.jpg"
+   ],
+   "status": "identified",
+   "title": "Mathematics",
+   "author": "McGraw-Hill",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 1.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "MATHEMATICS 12",
+   "orientation": "leaning",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL14996338W matched spine title 'MATHEMATICS'",
+   "views": 2,
+   "crop_ref": "crops/B047.jpg"
+  },
+  {
+   "id": "B048",
+   "shelf": "pan 11 / shelf 2",
+   "position": 11,
+   "frame_ref": "frames/f_0082076.jpg",
+   "frame_refs": [
+    "frames/f_0082076.jpg",
+    "frames/f_0088095.jpg"
+   ],
+   "status": "needs_appraisal",
+   "title": "Computer science",
+   "author": "J. Glenn Brookshear, Brookshear",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 1.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "COMPUTER SCIENCE 12",
+   "orientation": "leaning",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL3275955W matched spine title 'COMPUTER SCIENCE'",
+   "views": 2,
+   "crop_ref": "crops/B048.jpg"
+  },
+  {
+   "id": "B049",
+   "shelf": "pan 11 / shelf 2",
+   "position": 4,
+   "frame_ref": "frames/f_0088095.jpg",
+   "frame_refs": [
+    "frames/f_0088095.jpg"
+   ],
+   "status": "identified",
+   "title": "The man of the world",
+   "author": "Charles Macklin",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.6,
+   "replacement_cost": {
+    "amount": 153.0,
+    "currency": "INR",
+    "source": "Bookswagon (new, sale price)",
+    "url": "https://www.bookswagon.com/book/man-world-1792-edition1-charles/9789378304262",
+    "retrieved_at": "2026-12-09T12:06:46+00:00",
+    "converted": false,
+    "edition_isbn": "9789378304262",
+    "list_price": "199",
+    "availability": "Available",
+    "search_url": "https://www.bookswagon.com/search-books/man-of-the-world-charles-macklin"
+   },
+   "used_value": {
+    "amount": 153.0,
+    "currency": "INR",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=man+of+the+world&an=Charles+Macklin&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:06:50+00:00",
+    "condition_assumed": "Good (median of 4 used copies graded asnew)",
+    "converted": true,
+    "converted_from": {
+     "amount": 24.91,
+     "currency": "USD",
+     "rate": 92.54,
+     "rate_source": "Frankfurter (ECB) 2026-12-08",
+     "rate_url": "https://api.frankfurter.dev/v1/latest?from=USD&to=INR"
+    },
+    "capped_at_replacement": true,
+    "listings_used": [
+     "32431931238",
+     "32439368385",
+     "32433567355",
+     "32440141727"
+    ]
+   },
+   "spine_text_read": "THE MAN OF THE WORLDS",
+   "orientation": "leaning",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL169786W matched spine title 'THE MAN OF THE WORLDS'",
+   "views": 1,
+   "crop_ref": "crops/B049.jpg"
+  },
+  {
+   "id": "B050",
+   "shelf": "pan 11 / shelf 2",
+   "position": 5,
+   "frame_ref": "frames/f_0088095.jpg",
+   "frame_refs": [
+    "frames/f_0088095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "பொறியியல் கணிதவியல் பகுதி வேறுபாட்டு சமன்பாடுகள் - 2020",
+   "orientation": "leaning",
+   "id_evidence": "no catalogue match above 88 for 'பொறியியல் கணிதவியல் பகுதி வேறுபாட்டு சமன்பாடுகள் - 2020'",
+   "views": 1,
+   "crop_ref": "crops/B050.jpg"
+  },
+  {
+   "id": "B051",
+   "shelf": "pan 11 / shelf 2",
+   "position": 12,
+   "frame_ref": "frames/f_0082076.jpg",
+   "frame_refs": [
+    "frames/f_0082076.jpg",
+    "frames/f_0088095.jpg"
+   ],
+   "status": "identified",
+   "title": "Physics",
+   "author": "Aristotle",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 1.0,
+   "replacement_cost": {
+    "amount": 2257.05,
+    "currency": "INR",
+    "source": "AbeBooks (median of 10 cheapest new softcover listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Physics&an=Aristotle&sortby=17&n=100121501&bi=s",
+    "retrieved_at": "2026-12-09T12:05:48+00:00",
+    "converted": true,
+    "converted_from": {
+     "amount": 24.39,
+     "currency": "USD",
+     "rate": 92.54,
+     "rate_source": "Frankfurter (ECB) 2026-12-08",
+     "rate_url": "https://api.frankfurter.dev/v1/latest?from=USD&to=INR"
+    },
+    "listings_used": [
+     "30973807868",
+     "17095106796",
+     "32233365594",
+     "30046727098",
+     "31444611713",
+     "32243486276",
+     "17095106797",
+     "32169353767",
+     "30867726212",
+     "32421207568"
+    ]
+   },
+   "used_value": {
+    "amount": 1069.76,
+    "currency": "INR",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Physics&an=Aristotle&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:05:49+00:00",
+    "condition_assumed": "Good (median of 9 used copies graded asnew, fine, good, verygood)",
+    "converted": true,
+    "converted_from": {
+     "amount": 11.56,
+     "currency": "USD",
+     "rate": 92.54,
+     "rate_source": "Frankfurter (ECB) 2026-12-08",
+     "rate_url": "https://api.frankfurter.dev/v1/latest?from=USD&to=INR"
+    },
+    "listings_used": [
+     "31768293629",
+     "31890837003",
+     "32490248703",
+     "31884109282",
+     "30324813957",
+     "30281409877",
+     "32280281314",
+     "32459716268",
+     "31880223902"
+    ]
+   },
+   "spine_text_read": "PHYSICS",
+   "orientation": "leaning",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL151632W matched spine title 'PHYSICS'",
+   "views": 2,
+   "crop_ref": "crops/B051.jpg"
+  },
+  {
+   "id": "B052",
+   "shelf": "pan 12 / shelf 2",
+   "position": 1,
+   "frame_ref": "frames/f_0091094.jpg",
+   "frame_refs": [
+    "frames/f_0091094.jpg",
+    "frames/f_0092084.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "ELECTRONIC ENGINEERING Muthusubramanian Salivahanan",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'ELECTRONIC ENGINEERING'",
+   "views": 2,
+   "crop_ref": "crops/B052.jpg"
+  },
+  {
+   "id": "B053",
+   "shelf": "pan 12 / shelf 2",
+   "position": 2,
+   "frame_ref": "frames/f_0091094.jpg",
+   "frame_refs": [
+    "frames/f_0091094.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "Veerarajan",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'Veerarajan'",
+   "views": 1,
+   "crop_ref": "crops/B053.jpg"
+  },
+  {
+   "id": "B054",
+   "shelf": "pan 12 / shelf 2",
+   "position": 3,
+   "frame_ref": "frames/f_0092084.jpg",
+   "frame_refs": [
+    "frames/f_0091094.jpg",
+    "frames/f_0092084.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "Thirod ... Veenarajan Mc Graw Hill Education",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'Thirod ... Veenarajan Mc Graw Hill Education'",
+   "views": 2,
+   "crop_ref": "crops/B054.jpg"
+  },
+  {
+   "id": "B055",
+   "shelf": "pan 12 / shelf 2",
+   "position": 4,
+   "frame_ref": "frames/f_0092084.jpg",
+   "frame_refs": [
+    "frames/f_0092084.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "நாட்குறிப்பு - 2020",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'நாட்குறிப்பு - 2020'",
+   "views": 1,
+   "crop_ref": "crops/B055.jpg"
+  },
+  {
+   "id": "B056",
+   "shelf": "pan 12 / shelf 2",
+   "position": 5,
+   "frame_ref": "frames/f_0092084.jpg",
+   "frame_refs": [
+    "frames/f_0092084.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "Diari",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'Diari'",
+   "views": 1,
+   "crop_ref": "crops/B056.jpg"
+  },
+  {
+   "id": "B057",
+   "shelf": "pan 12 / shelf 1",
+   "position": 1,
+   "frame_ref": "frames/f_0092084.jpg",
+   "frame_refs": [
+    "frames/f_0091094.jpg",
+    "frames/f_0092084.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": null,
+   "spine_thickness_cm": null,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "",
+   "orientation": "upright",
+   "id_evidence": "spine not legible",
+   "views": 2,
+   "crop_ref": "crops/B057.jpg"
+  },
+  {
+   "id": "B058",
+   "shelf": "unit 17 / shelf 1",
+   "position": 5,
+   "frame_ref": "frames/f_0097089.jpg",
+   "frame_refs": [
+    "frames/f_0097089.jpg",
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 224.7,
+   "spine_thickness_cm": 61.7,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "तत्त्वज्ञान",
+   "orientation": "flat",
+   "id_evidence": "no catalogue match above 88 for 'तत्त्वज्ञान'",
+   "views": 2,
+   "crop_ref": "crops/B058.jpg"
+  },
+  {
+   "id": "B059",
+   "shelf": "unit 17 / shelf 1",
+   "position": 6,
+   "frame_ref": "frames/f_0097089.jpg",
+   "frame_refs": [
+    "frames/f_0097089.jpg",
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 176.0,
+   "spine_thickness_cm": 92.2,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "तत्त्वज्ञान",
+   "orientation": "flat",
+   "id_evidence": "no catalogue match above 88 for 'तत्त्वज्ञान'",
+   "views": 2,
+   "crop_ref": "crops/B059.jpg"
+  },
+  {
+   "id": "B060",
+   "shelf": "unit 17 / shelf 1",
+   "position": 4,
+   "frame_ref": "frames/f_0097089.jpg",
+   "frame_refs": [
+    "frames/f_0097089.jpg",
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 128.3,
+   "spine_thickness_cm": 65.3,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "मोक्षमाला तत्त्वज्ञान",
+   "orientation": "flat",
+   "id_evidence": "no catalogue match above 88 for 'मोक्षमाला तत्त्वज्ञान'",
+   "views": 2,
+   "crop_ref": "crops/B060.jpg"
+  },
+  {
+   "id": "B061",
+   "shelf": "unit 17 / shelf 1",
+   "position": 3,
+   "frame_ref": "frames/f_0104095.jpg",
+   "frame_refs": [
+    "frames/f_0097089.jpg",
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 124.9,
+   "spine_thickness_cm": 44.6,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "मोक्षमाला जीवनकला",
+   "orientation": "flat",
+   "id_evidence": "no catalogue match above 88 for 'मोक्षमाला जीवनकला'",
+   "views": 2,
+   "crop_ref": "crops/B061.jpg"
+  },
+  {
+   "id": "B062",
+   "shelf": "unit 17 / shelf 1",
+   "position": 2,
+   "frame_ref": "frames/f_0097089.jpg",
+   "frame_refs": [
+    "frames/f_0097089.jpg",
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 106.0,
+   "spine_thickness_cm": 43.1,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "जीवनकला",
+   "orientation": "flat",
+   "id_evidence": "no catalogue match above 88 for 'जीवनकला'",
+   "views": 2,
+   "crop_ref": "crops/B062.jpg"
+  },
+  {
+   "id": "B063",
+   "shelf": "unit 17 / shelf 1",
+   "position": 1,
+   "frame_ref": "frames/f_0097089.jpg",
+   "frame_refs": [
+    "frames/f_0097089.jpg",
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 69.7,
+   "spine_thickness_cm": 68.0,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "",
+   "orientation": "flat",
+   "id_evidence": "spine not legible",
+   "views": 2,
+   "crop_ref": "crops/B063.jpg"
+  },
+  {
+   "id": "B064",
+   "shelf": "unit 17 / shelf 2",
+   "position": 6,
+   "frame_ref": "frames/f_0097089.jpg",
+   "frame_refs": [
+    "frames/f_0097089.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 44.0,
+   "spine_thickness_cm": 5.7,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "அரசின்சைக்கிள் - 2020",
+   "orientation": "leaning",
+   "id_evidence": "no catalogue match above 88 for 'அரசின்சைக்கிள் - 2020'",
+   "views": 1,
+   "crop_ref": "crops/B064.jpg"
+  },
+  {
+   "id": "B065",
+   "shelf": "unit 17 / shelf 2",
+   "position": 4,
+   "frame_ref": "frames/f_0097089.jpg",
+   "frame_refs": [
+    "frames/f_0097089.jpg",
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 72.6,
+   "spine_thickness_cm": 12.6,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "Diary 2017 MATHEMATICS",
+   "orientation": "leaning",
+   "id_evidence": "no catalogue match above 88 for 'Diary 2017 MATHEMATICS'",
+   "views": 2,
+   "crop_ref": "crops/B065.jpg"
+  },
+  {
+   "id": "B066",
+   "shelf": "unit 17 / shelf 2",
+   "position": 7,
+   "frame_ref": "frames/f_0097089.jpg",
+   "frame_refs": [
+    "frames/f_0097089.jpg",
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 98.7,
+   "spine_thickness_cm": 28.8,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "VOLUME 2 MATHEMATICS CHEMISTRY",
+   "orientation": "leaning",
+   "id_evidence": "no catalogue match above 88 for 'MATHEMATICS CHEMISTRY'",
+   "views": 2,
+   "crop_ref": "crops/B066.jpg"
+  },
+  {
+   "id": "B067",
+   "shelf": "unit 17 / shelf 2",
+   "position": 8,
+   "frame_ref": "frames/f_0104095.jpg",
+   "frame_refs": [
+    "frames/f_0097089.jpg",
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 183.8,
+   "spine_thickness_cm": 142.8,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "VOLUME-1 MATHEMATICS",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'VOLUME-1 MATHEMATICS'",
+   "views": 2,
+   "crop_ref": "crops/B067.jpg"
+  },
+  {
+   "id": "B068",
+   "shelf": "unit 17 / shelf 2",
+   "position": 10,
+   "frame_ref": "frames/f_0097089.jpg",
+   "frame_refs": [
+    "frames/f_0097089.jpg",
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 291.6,
+   "spine_thickness_cm": 89.5,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "COMPUTER SCIENCE PHYSICS 12",
+   "orientation": "leaning",
+   "id_evidence": "no catalogue match above 88 for 'COMPUTER SCIENCE PHYSICS'",
+   "views": 2,
+   "crop_ref": "crops/B068.jpg"
+  },
+  {
+   "id": "B069",
+   "shelf": "unit 17 / shelf 2",
+   "position": 11,
+   "frame_ref": "frames/f_0097089.jpg",
+   "frame_refs": [
+    "frames/f_0097089.jpg",
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 162.3,
+   "spine_thickness_cm": 71.5,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "",
+   "orientation": "leaning",
+   "id_evidence": "spine not legible",
+   "views": 2,
+   "crop_ref": "crops/B069.jpg"
+  },
+  {
+   "id": "B070",
+   "shelf": "unit 17 / shelf 2",
+   "position": 13,
+   "frame_ref": "frames/f_0097089.jpg",
+   "frame_refs": [
+    "frames/f_0097089.jpg",
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 236.7,
+   "spine_thickness_cm": 121.3,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "",
+   "orientation": "leaning",
+   "id_evidence": "spine not legible",
+   "views": 2,
+   "crop_ref": "crops/B070.jpg"
+  },
+  {
+   "id": "B071",
+   "shelf": "unit 17 / shelf 2",
+   "position": 14,
+   "frame_ref": "frames/f_0104095.jpg",
+   "frame_refs": [
+    "frames/f_0097089.jpg",
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 93.7,
+   "spine_thickness_cm": 7.5,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "VOLUME-II MATHEMATICS XI Volume 1 11",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'VOLUME-II MATHEMATICS XI Volume 1'",
+   "views": 2,
+   "crop_ref": "crops/B071.jpg"
+  },
+  {
+   "id": "B072",
+   "shelf": "unit 17 / shelf 2",
+   "position": 15,
+   "frame_ref": "frames/f_0097089.jpg",
+   "frame_refs": [
+    "frames/f_0097089.jpg",
+    "frames/f_0104095.jpg"
+   ],
+   "status": "identified",
+   "title": "Mathematics",
+   "author": "McGraw-Hill",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 69.9,
+   "spine_thickness_cm": 2.8,
+   "id_confidence": 1.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "XI MATHEMATICS Volume I",
+   "orientation": "upright",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL14996338W matched spine title 'MATHEMATICS'",
+   "views": 2,
+   "crop_ref": "crops/B072.jpg"
+  },
+  {
+   "id": "B073",
+   "shelf": "unit 17 / shelf 2",
+   "position": 16,
+   "frame_ref": "frames/f_0097089.jpg",
+   "frame_refs": [
+    "frames/f_0097089.jpg"
+   ],
+   "status": "needs_appraisal",
+   "title": "Chemistry",
+   "author": "Theodore L. Brown, H. Eugene Lemay",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 56.3,
+   "spine_thickness_cm": 3.2,
+   "id_confidence": 1.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "CHEMISTRY 11",
+   "orientation": "upright",
+   "id_evidence": "Open Library https://openlibrary.org/works/OL15130687W matched spine title 'CHEMISTRY'",
+   "views": 1,
+   "crop_ref": "crops/B073.jpg"
+  },
+  {
+   "id": "B074",
+   "shelf": "unit 17 / shelf 2",
+   "position": 17,
+   "frame_ref": "frames/f_0104095.jpg",
+   "frame_refs": [
+    "frames/f_0097089.jpg",
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 49.8,
+   "spine_thickness_cm": 2.2,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "XI PHYSICS VOLUME-1 CHEMISTRY 11",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'XI PHYSICS VOLUME-1 CHEMISTRY'",
+   "views": 2,
+   "crop_ref": "crops/B074.jpg"
+  },
+  {
+   "id": "B075",
+   "shelf": "unit 17 / shelf 2",
+   "position": 2,
+   "frame_ref": "frames/f_0104095.jpg",
+   "frame_refs": [
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 7.7,
+   "spine_thickness_cm": 1.1,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "",
+   "orientation": "upright",
+   "id_evidence": "spine not legible",
+   "views": 1,
+   "crop_ref": "crops/B075.jpg"
+  },
+  {
+   "id": "B076",
+   "shelf": "unit 17 / shelf 2",
+   "position": 3,
+   "frame_ref": "frames/f_0104095.jpg",
+   "frame_refs": [
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 19.1,
+   "spine_thickness_cm": 3.2,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "Third edition Veerarajan Mc Graw Hill Education",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'Third edition Veerarajan Mc Graw Hill Education'",
+   "views": 1,
+   "crop_ref": "crops/B076.jpg"
+  },
+  {
+   "id": "B077",
+   "shelf": "unit 17 / shelf 2",
+   "position": 1,
+   "frame_ref": "frames/f_0104095.jpg",
+   "frame_refs": [
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 48.6,
+   "spine_thickness_cm": 7.3,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "திவ்யபிரபந்தம் மூலமும் உரையும் அச்சுக்கோப்பு - 2020",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'திவ்யபிரபந்தம் மூலமும் உரையும் அச்சுக்கோப்பு - 2020'",
+   "views": 1,
+   "crop_ref": "crops/B077.jpg"
+  },
+  {
+   "id": "B078",
+   "shelf": "unit 17 / shelf 2",
+   "position": 5,
+   "frame_ref": "frames/f_0104095.jpg",
+   "frame_refs": [
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 82.3,
+   "spine_thickness_cm": 18.8,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "VOLUME-2 MATHEMATICS",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'VOLUME-2 MATHEMATICS'",
+   "views": 1,
+   "crop_ref": "crops/B078.jpg"
+  },
+  {
+   "id": "B079",
+   "shelf": "unit 17 / shelf 2",
+   "position": 9,
+   "frame_ref": "frames/f_0104095.jpg",
+   "frame_refs": [
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 677.1,
+   "spine_thickness_cm": 153.9,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "VOLUME-1 COMPUTER SCIENCE 12",
+   "orientation": "upright",
+   "id_evidence": "no catalogue match above 88 for 'VOLUME-1 COMPUTER SCIENCE'",
+   "views": 1,
+   "crop_ref": "crops/B079.jpg"
+  },
+  {
+   "id": "B080",
+   "shelf": "unit 17 / shelf 2",
+   "position": 12,
+   "frame_ref": "frames/f_0104095.jpg",
+   "frame_refs": [
+    "frames/f_0104095.jpg"
+   ],
+   "status": "unidentified",
+   "title": "",
+   "author": "",
+   "edition": "",
+   "isbn": "",
+   "spine_height_cm": 580.3,
+   "spine_thickness_cm": 89.2,
+   "id_confidence": 0.0,
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "spine_text_read": "",
+   "orientation": "upright",
+   "id_evidence": "spine not legible",
+   "views": 1,
+   "crop_ref": "crops/B080.jpg"
+  }
+ ],
+ "items": [
+  {
+   "id": "I001",
+   "category": "furniture",
+   "description": "light grey wooden vanity or cabinet with silver handles",
+   "brand_model": "",
+   "frame_ref": "frames/f_0003074.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": 35000.0,
+    "high": 35000.0,
+    "source": "Wooden Grey Bathroom Cabinet Vanity at ₹ 35000/piece | लकड़ी के बने बाथरूम वैनिटी in Jaipur | ID: 2856394991897",
+    "url": "https://www.indiamart.com/proddetail/wooden-grey-bathroom-cabinet-vanity-2856394991897.html",
+    "retrieved_at": "2026-12-09T12:11:38+00:00",
+    "currency": "INR",
+    "basis": "comparable listings for 'wood, metal light grey wooden vanity or cabinet with silver handles'",
+    "all_sources": [
+     {
+      "amount": 35000.0,
+      "url": "https://www.indiamart.com/proddetail/wooden-grey-bathroom-cabinet-vanity-2856394991897.html",
+      "retrieved_at": "2026-12-09T12:11:38+00:00",
+      "title": "Wooden Grey Bathroom Cabinet Vanity at ₹ 35000/piece | लकड़ी के बने बाथरूम वैनिटी in Jaipur | ID: 2856394991897"
+     }
+    ]
+   },
+   "confidence": 0.6,
+   "material": "wood, metal",
+   "brand_evidence": "",
+   "mount": "floor",
+   "views": 1,
+   "crop_ref": "crops/I001.jpg"
+  },
+  {
+   "id": "I002",
+   "category": "furniture",
+   "description": "light grey wooden cabinet or wall paneling",
+   "brand_model": "",
+   "frame_ref": "frames/f_0003074.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "wood",
+   "brand_evidence": "",
+   "mount": "floor",
+   "views": 1,
+   "crop_ref": "crops/I002.jpg"
+  },
+  {
+   "id": "I003",
+   "category": "other",
+   "description": "dark maroon slipper or sandal",
+   "brand_model": "",
+   "frame_ref": "frames/f_0003074.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "synthetic",
+   "brand_evidence": "",
+   "mount": "floor",
+   "views": 1,
+   "crop_ref": "crops/I003.jpg"
+  },
+  {
+   "id": "I004",
+   "category": "furniture",
+   "description": "bed with red floral pattern bedspread",
+   "brand_model": "",
+   "frame_ref": "frames/f_0025089.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": 1036.0,
+    "high": 1600.0,
+    "source": "Red Cotton Bedsheet | HomeMonde Lifestyle; Beautiful Refreshing Red Flowers Jumbo Size Bedsheet",
+    "url": "https://www.homemonde.in/products/imprimer-vignette-red-cotton-floral-printed-bedsheet",
+    "retrieved_at": "2026-12-09T12:11:32+00:00",
+    "currency": "INR",
+    "basis": "comparable listings for 'bed with red floral pattern bedspread'",
+    "all_sources": [
+     {
+      "amount": 1036.0,
+      "url": "https://www.homemonde.in/products/imprimer-vignette-red-cotton-floral-printed-bedsheet",
+      "retrieved_at": "2026-12-09T12:11:32+00:00",
+      "title": "Red Cotton Bedsheet | HomeMonde Lifestyle"
+     },
+     {
+      "amount": 1600.0,
+      "url": "https://www.indianfabrico.com/product/beautiful-aroma-refreshing-red-flowers-king-size-bedsheet/",
+      "retrieved_at": "2026-12-09T12:11:34+00:00",
+      "title": "Beautiful Refreshing Red Flowers Jumbo Size Bedsheet"
+     }
+    ]
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "floor",
+   "views": 1,
+   "crop_ref": "crops/I004.jpg"
+  },
+  {
+   "id": "I005",
+   "category": "furniture",
+   "description": "beige plastic armchair",
+   "brand_model": "",
+   "frame_ref": "frames/f_0025089.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": 799.0,
+    "high": 799.0,
+    "source": "Settle Ease Arm Plastic Chair - Beige &ndash; Chera Home Junction",
+    "url": "https://www.cherahomejunction.com/products/settle-ease-modern-comfortable-living-room-accent-chairbeige",
+    "retrieved_at": "2026-12-09T12:11:36+00:00",
+    "currency": "INR",
+    "basis": "comparable listings for 'beige plastic armchair'",
+    "all_sources": [
+     {
+      "amount": 799.0,
+      "url": "https://www.cherahomejunction.com/products/settle-ease-modern-comfortable-living-room-accent-chairbeige",
+      "retrieved_at": "2026-12-09T12:11:36+00:00",
+      "title": "Settle Ease Arm Plastic Chair - Beige &ndash; Chera Home Junction"
+     }
+    ]
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "floor",
+   "views": 1,
+   "crop_ref": "crops/I005.jpg"
+  },
+  {
+   "id": "I006",
+   "category": "furniture",
+   "description": "large white and grey marbled finish wall-to-wall cabinetry and wardrobe unit",
+   "brand_model": "",
+   "frame_ref": "frames/f_0025089.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "floor",
+   "views": 1,
+   "crop_ref": "crops/I006.jpg"
+  },
+  {
+   "id": "I007",
+   "category": "appliance",
+   "description": "brown ceiling fan with four blades",
+   "brand_model": "",
+   "frame_ref": "frames/f_0025089.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": 1125.0,
+    "high": 1125.0,
+    "source": "Buy Sameer Gati 600mm 4 Blade Brown Ceiling Fan Online At Best Price On Moglix",
+    "url": "https://www.moglix.com/sameer-gati-600mm-4-blade-brown-ceiling-fan/mp/msn2r1z09w50dr",
+    "retrieved_at": "2026-12-09T12:11:31+00:00",
+    "currency": "INR",
+    "basis": "comparable listings for 'brown ceiling fan with four blades'",
+    "all_sources": [
+     {
+      "amount": 1125.0,
+      "url": "https://www.moglix.com/sameer-gati-600mm-4-blade-brown-ceiling-fan/mp/msn2r1z09w50dr",
+      "retrieved_at": "2026-12-09T12:11:31+00:00",
+      "title": "Buy Sameer Gati 600mm 4 Blade Brown Ceiling Fan Online At Best Price On Moglix"
+     }
+    ]
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "ceiling",
+   "views": 1,
+   "crop_ref": "crops/I007.jpg"
+  },
+  {
+   "id": "I008",
+   "category": "furniture",
+   "description": "wooden window with decorative security bars",
+   "brand_model": "",
+   "frame_ref": "frames/f_0025089.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": 3600.0,
+    "high": 16000.0,
+    "source": "Wooden Window Frame With Iron Grill at ₹ 16000/piece | Window Wooden Frame in Namakkal | ID: 2859664335733; Iron Wooden Window Frames With Grill at ₹ 3800/sq ft | Maharajganj | ID: 2857504725530; Simple Wooden Window With Grills at ₹ 3600/piece in Madurai | ID: 2850370456873",
+    "url": "https://www.indiamart.com/proddetail/wooden-window-with-grills-2850370456873.html",
+    "retrieved_at": "2026-12-09T12:11:40+00:00",
+    "currency": "INR",
+    "basis": "comparable listings for 'wooden window with decorative security bars'",
+    "all_sources": [
+     {
+      "amount": 16000.0,
+      "url": "https://www.indiamart.com/proddetail/wooden-window-frame-with-iron-grill-2859664335733.html",
+      "retrieved_at": "2026-12-09T12:11:38+00:00",
+      "title": "Wooden Window Frame With Iron Grill at ₹ 16000/piece | Window Wooden Frame in Namakkal | ID: 2859664335733"
+     },
+     {
+      "amount": 3800.0,
+      "url": "https://www.indiamart.com/proddetail/iron-wooden-window-frames-with-grill-2857504725530.html",
+      "retrieved_at": "2026-12-09T12:11:39+00:00",
+      "title": "Iron Wooden Window Frames With Grill at ₹ 3800/sq ft | Maharajganj | ID: 2857504725530"
+     },
+     {
+      "amount": 3600.0,
+      "url": "https://www.indiamart.com/proddetail/wooden-window-with-grills-2850370456873.html",
+      "retrieved_at": "2026-12-09T12:11:40+00:00",
+      "title": "Simple Wooden Window With Grills at ₹ 3600/piece in Madurai | ID: 2850370456873"
+     }
+    ]
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_wall",
+   "views": 1,
+   "crop_ref": "crops/I008.jpg"
+  },
+  {
+   "id": "I009",
+   "category": "furniture",
+   "description": "window seat storage unit with a cushioned top in pale green floral pattern fabric",
+   "brand_model": "",
+   "frame_ref": "frames/f_0025089.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": 4299.0,
+    "high": 4299.0,
+    "source": "urbanladder.com",
+    "url": "https://www.urbanladder.com/product/cairo-solid-wood-2-seater-bench-in-floral-print-green-kantha-fabric-8118287",
+    "retrieved_at": "2026-12-09T12:11:42+00:00",
+    "currency": "INR",
+    "basis": "comparable listings for 'window seat storage unit with a cushioned top in pale green floral pattern fabric'",
+    "all_sources": [
+     {
+      "amount": 4299.0,
+      "url": "https://www.urbanladder.com/product/cairo-solid-wood-2-seater-bench-in-floral-print-green-kantha-fabric-8118287",
+      "retrieved_at": "2026-12-09T12:11:42+00:00",
+      "title": "urbanladder.com"
+     }
+    ]
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "floor",
+   "views": 1,
+   "crop_ref": "crops/I009.jpg"
+  },
+  {
+   "id": "I010",
+   "category": "furniture",
+   "description": "white marbled top cabinet with storage compartments below",
+   "brand_model": "",
+   "frame_ref": "frames/f_0025089.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "floor",
+   "views": 1,
+   "crop_ref": "crops/I010.jpg"
+  },
+  {
+   "id": "I011",
+   "category": "shelving",
+   "description": "brown wood-textured wall cabinet with glass viewing windows and silver handles",
+   "brand_model": "",
+   "frame_ref": "frames/f_0035079.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_wall",
+   "views": 2,
+   "crop_ref": "crops/I011.jpg"
+  },
+  {
+   "id": "I012",
+   "category": "furniture",
+   "description": "small white table in the foreground",
+   "brand_model": "",
+   "frame_ref": "frames/f_0025089.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "floor",
+   "views": 1,
+   "crop_ref": "crops/I012.jpg"
+  },
+  {
+   "id": "I013",
+   "category": "shelving",
+   "description": "white textured wall cabinets with silver handles",
+   "brand_model": "",
+   "frame_ref": "frames/f_0035079.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_wall",
+   "views": 1,
+   "crop_ref": "crops/I013.jpg"
+  },
+  {
+   "id": "I014",
+   "category": "electronics",
+   "description": "white electrical outlet plate",
+   "brand_model": "",
+   "frame_ref": "frames/f_0035079.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": 219.0,
+    "high": 965.0,
+    "source": "Buy Dewon Electric 12 Module Plastic White Wall Switch Board Plate Online At Price ₹219; BAHUL 7 Switch Board with Regulator &amp; 2x5A Socket White Surface Wall Plate Price in India - Buy BAHUL 7 Switch Board; ANenterprises Heavy Duty Modular White Electric Switchboard Panel with 6 Sockets &amp; 6 Switches Wall Plate Price in In",
+    "url": "https://www.moglix.com/dewon-electric-12-module-plastic-white-wall-switch-board-plate/mp/msnl5glezz0yk4",
+    "retrieved_at": "2026-12-09T12:11:31+00:00",
+    "currency": "INR",
+    "basis": "comparable listings for 'white electrical outlet plate'",
+    "all_sources": [
+     {
+      "amount": 219.0,
+      "url": "https://www.moglix.com/dewon-electric-12-module-plastic-white-wall-switch-board-plate/mp/msnl5glezz0yk4",
+      "retrieved_at": "2026-12-09T12:11:31+00:00",
+      "title": "Buy Dewon Electric 12 Module Plastic White Wall Switch Board Plate Online At Price ₹219"
+     },
+     {
+      "amount": 965.0,
+      "url": "https://www.flipkart.com/bahul-7-switch-board-regulator-2x5a-socket-white-surface-wall-plate/p/itmbca497f74b2bc",
+      "retrieved_at": "2026-12-09T12:11:33+00:00",
+      "title": "BAHUL 7 Switch Board with Regulator &amp; 2x5A Socket White Surface Wall Plate Price in India - Buy BAHUL 7 Switch Board"
+     },
+     {
+      "amount": 575.0,
+      "url": "https://www.flipkart.com/anenterprises-heavy-duty-modular-white-electric-switchboard-panel-6-sockets-switches-wall-plate/p/itm229dd709300b3",
+      "retrieved_at": "2026-12-09T12:11:34+00:00",
+      "title": "ANenterprises Heavy Duty Modular White Electric Switchboard Panel with 6 Sockets &amp; 6 Switches Wall Plate Price in In"
+     }
+    ]
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_wall",
+   "views": 1,
+   "crop_ref": "crops/I014.jpg"
+  },
+  {
+   "id": "I015",
+   "category": "electronics",
+   "description": "white electrical switch plate",
+   "brand_model": "",
+   "frame_ref": "frames/f_0035079.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": 95.0,
+    "high": 575.0,
+    "source": "AP AP SilverLine Wall Plate 6Module (8x3) | Premium Modular Switch Board Plate | Wall Plate Price in India - Buy AP AP S; ANenterprises Modular Electrical Extension Switch Board Plate Wall Plate Price in India - Buy ANenterprises Modular Elec; Modular Electrical Switch Plates at ₹ 95/piece | Modular Plates in Khurai | ID: 2851563754788",
+    "url": "https://www.indiamart.com/proddetail/modular-electrical-switch-plates-2851563754788.html",
+    "retrieved_at": "2026-12-09T12:11:40+00:00",
+    "currency": "INR",
+    "basis": "comparable listings for 'white electrical switch plate'",
+    "all_sources": [
+     {
+      "amount": 145.0,
+      "url": "https://www.flipkart.com/ap-silverline-wall-plate-6module-8x3-premium-modular-switch-board/p/itm150b1ae8a8fda",
+      "retrieved_at": "2026-12-09T12:11:37+00:00",
+      "title": "AP AP SilverLine Wall Plate 6Module (8x3) | Premium Modular Switch Board Plate | Wall Plate Price in India - Buy AP AP S"
+     },
+     {
+      "amount": 575.0,
+      "url": "https://www.flipkart.com/anenterprises-modular-electrical-extension-switch-board-plate-wall/p/itm34a5c3e4eb47d?pid=EWPHRV7W3HFG5CRZ&lid=LSTEWPHRV7W3HFG5CRZKPNXGX&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJyZWNvIiwicHJwdCI6InBwIiwibWlkIjoicHJvZHVjdFJlY29tbWVuZGF0aW9uL3NpbWlsYXIifQ%3D%3D",
+      "retrieved_at": "2026-12-09T12:11:39+00:00",
+      "title": "ANenterprises Modular Electrical Extension Switch Board Plate Wall Plate Price in India - Buy ANenterprises Modular Elec"
+     },
+     {
+      "amount": 95.0,
+      "url": "https://www.indiamart.com/proddetail/modular-electrical-switch-plates-2851563754788.html",
+      "retrieved_at": "2026-12-09T12:11:40+00:00",
+      "title": "Modular Electrical Switch Plates at ₹ 95/piece | Modular Plates in Khurai | ID: 2851563754788"
+     }
+    ]
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_wall",
+   "views": 1,
+   "crop_ref": "crops/I015.jpg"
+  },
+  {
+   "id": "I016",
+   "category": "furniture",
+   "description": "countertop with white marble-like top and wood-textured cabinets below",
+   "brand_model": "",
+   "frame_ref": "frames/f_0035079.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "floor",
+   "views": 1,
+   "crop_ref": "crops/I016.jpg"
+  },
+  {
+   "id": "I017",
+   "category": "other",
+   "description": "wooden door with geometric wood and white pattern inlay",
+   "brand_model": "",
+   "frame_ref": "frames/f_0035079.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_wall",
+   "views": 1,
+   "crop_ref": "crops/I017.jpg"
+  },
+  {
+   "id": "I018",
+   "category": "furniture",
+   "description": "large wooden wardrobe cabinet with geometric white and wood grain panels, silver metal handles, and overhead storage compartments",
+   "brand_model": "",
+   "frame_ref": "frames/f_0040085.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": 34900.0,
+    "high": 48900.0,
+    "source": "Casio Carving Wardrobe in White &amp; Natural Finish | Solid Mango Wood Wardrobe | Arina Living India  &ndash; Arinalivi; Handcrafted Antique White Carved Wooden Wardrobe Cabinet – 90×40×180 cm | Vintage Distressed Almirah - Haveli East West ",
+    "url": "https://arinaliving.com/products/casio-carving-wardrobe-in-white-natural-finish-mango-wood",
+    "retrieved_at": "2026-12-09T12:11:35+00:00",
+    "currency": "INR",
+    "basis": "comparable listings for 'wood and metal large wooden wardrobe cabinet with geometric white and wood grain panels, silver metal handles, and overhead storage compartments'",
+    "all_sources": [
+     {
+      "amount": 34900.0,
+      "url": "https://arinaliving.com/products/casio-carving-wardrobe-in-white-natural-finish-mango-wood",
+      "retrieved_at": "2026-12-09T12:11:35+00:00",
+      "title": "Casio Carving Wardrobe in White &amp; Natural Finish | Solid Mango Wood Wardrobe | Arina Living India  &ndash; Arinalivi"
+     },
+     {
+      "amount": 48900.0,
+      "url": "https://havelieastwestdesigns.in/product/carved-almirah-distressed/",
+      "retrieved_at": "2026-12-09T12:11:38+00:00",
+      "title": "Handcrafted Antique White Carved Wooden Wardrobe Cabinet – 90×40×180 cm | Vintage Distressed Almirah - Haveli East West "
+     }
+    ]
+   },
+   "confidence": 0.6,
+   "material": "wood and metal",
+   "brand_evidence": "",
+   "mount": "on_wall",
+   "views": 1,
+   "crop_ref": "crops/I018.jpg"
+  },
+  {
+   "id": "I019",
+   "category": "appliance",
+   "description": "small white appliance",
+   "brand_model": "",
+   "frame_ref": "frames/f_0040085.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "plastic",
+   "brand_evidence": "",
+   "mount": "on_furniture",
+   "views": 1,
+   "crop_ref": "crops/I019.jpg"
+  },
+  {
+   "id": "I020",
+   "category": "lighting",
+   "description": "square white ceiling light fixture",
+   "brand_model": "",
+   "frame_ref": "frames/f_0040085.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": 200.0,
+    "high": 3700.0,
+    "source": "skelora.in; 20W Pure White 127mm POP LED Square Panel Light, 115V at ₹ 200/piece in Junagadh",
+    "url": "https://www.indiamart.com/proddetail/127mm-pop-led-square-panel-light-23859203848.html",
+    "retrieved_at": "2026-12-09T12:11:35+00:00",
+    "currency": "INR",
+    "basis": "comparable listings for 'plastic and metal square white ceiling light fixture'",
+    "all_sources": [
+     {
+      "amount": 3700.0,
+      "url": "https://skelora.in/Acrylic-Iron-Modern-Square-Surface-Ceiling-Light-White/catalogue/mOjca9UZ/egmmj_Wn",
+      "retrieved_at": "2026-12-09T12:11:34+00:00",
+      "title": "skelora.in"
+     },
+     {
+      "amount": 200.0,
+      "url": "https://www.indiamart.com/proddetail/127mm-pop-led-square-panel-light-23859203848.html",
+      "retrieved_at": "2026-12-09T12:11:35+00:00",
+      "title": "20W Pure White 127mm POP LED Square Panel Light, 115V at ₹ 200/piece in Junagadh"
+     }
+    ]
+   },
+   "confidence": 0.6,
+   "material": "plastic and metal",
+   "brand_evidence": "",
+   "mount": "ceiling",
+   "views": 1,
+   "crop_ref": "crops/I020.jpg"
+  },
+  {
+   "id": "I021",
+   "category": "lighting",
+   "description": "square white ceiling light fixture",
+   "brand_model": "",
+   "frame_ref": "frames/f_0040085.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": 200.0,
+    "high": 3700.0,
+    "source": "skelora.in; 20W Pure White 127mm POP LED Square Panel Light, 115V at ₹ 200/piece in Junagadh",
+    "url": "https://www.indiamart.com/proddetail/127mm-pop-led-square-panel-light-23859203848.html",
+    "retrieved_at": "2026-12-09T12:11:35+00:00",
+    "currency": "INR",
+    "basis": "comparable listings for 'plastic and metal square white ceiling light fixture'",
+    "all_sources": [
+     {
+      "amount": 3700.0,
+      "url": "https://skelora.in/Acrylic-Iron-Modern-Square-Surface-Ceiling-Light-White/catalogue/mOjca9UZ/egmmj_Wn",
+      "retrieved_at": "2026-12-09T12:11:34+00:00",
+      "title": "skelora.in"
+     },
+     {
+      "amount": 200.0,
+      "url": "https://www.indiamart.com/proddetail/127mm-pop-led-square-panel-light-23859203848.html",
+      "retrieved_at": "2026-12-09T12:11:35+00:00",
+      "title": "20W Pure White 127mm POP LED Square Panel Light, 115V at ₹ 200/piece in Junagadh"
+     }
+    ]
+   },
+   "confidence": 0.6,
+   "material": "plastic and metal",
+   "brand_evidence": "",
+   "mount": "ceiling",
+   "views": 1,
+   "crop_ref": "crops/I021.jpg"
+  },
+  {
+   "id": "I022",
+   "category": "furniture",
+   "description": "light gray/white vertically striped overhead wall cabinets with silver handles",
+   "brand_model": "",
+   "frame_ref": "frames/f_0045078.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "laminate and metal",
+   "brand_evidence": "",
+   "mount": "on_wall",
+   "views": 1,
+   "crop_ref": "crops/I022.jpg"
+  },
+  {
+   "id": "I023",
+   "category": "furniture",
+   "description": "small wall-mounted cabinet with wood grain texture and diagonal cutouts",
+   "brand_model": "",
+   "frame_ref": "frames/f_0045078.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "wood, glass, metal",
+   "brand_evidence": "",
+   "mount": "on_wall",
+   "views": 1,
+   "crop_ref": "crops/I023.jpg"
+  },
+  {
+   "id": "I024",
+   "category": "furniture",
+   "description": "base cabinet unit with marble patterned countertop, white marble finish doors, and wood grain drawers",
+   "brand_model": "",
+   "frame_ref": "frames/f_0045078.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "stone, laminate, metal",
+   "brand_evidence": "",
+   "mount": "floor",
+   "views": 1,
+   "crop_ref": "crops/I024.jpg"
+  },
+  {
+   "id": "I025",
+   "category": "shelving",
+   "description": "wooden wall-mounted cabinet with striped pattern and glass inserts",
+   "brand_model": "",
+   "frame_ref": "frames/f_0052079.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "wood and glass",
+   "brand_evidence": "",
+   "mount": "on_wall",
+   "views": 1,
+   "crop_ref": "crops/I025.jpg"
+  },
+  {
+   "id": "I026",
+   "category": "shelving",
+   "description": "white and brown wooden cabinet or shelf",
+   "brand_model": "",
+   "frame_ref": "frames/f_0054078.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_wall",
+   "views": 1,
+   "crop_ref": "crops/I026.jpg"
+  },
+  {
+   "id": "I027",
+   "category": "lighting",
+   "description": "white plastic lantern style lamp with a blue top",
+   "brand_model": "",
+   "frame_ref": "frames/f_0054078.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": 77.0,
+    "high": 656.0,
+    "source": "Lipzie Portable Camping Lantern – Safe &amp; Durable White Light Tent Lamp Blue Plastic Hanging Lantern Price in India -; Waterproof Camping Lantern – 12 LED Light for Outdoors",
+    "url": "https://deodap.in/products/white-light-tent-light",
+    "retrieved_at": "2026-12-09T12:11:41+00:00",
+    "currency": "INR",
+    "basis": "comparable listings for 'white plastic lantern style lamp with a blue top'",
+    "all_sources": [
+     {
+      "amount": 656.0,
+      "url": "https://www.flipkart.com/hi/lipzie-portable-camping-lantern-safe-durable-white-light-tent-lamp-blue-plastic-hanging/p/itm649da26a23bae",
+      "retrieved_at": "2026-12-09T12:11:39+00:00",
+      "title": "Lipzie Portable Camping Lantern – Safe &amp; Durable White Light Tent Lamp Blue Plastic Hanging Lantern Price in India -"
+     },
+     {
+      "amount": 77.0,
+      "url": "https://deodap.in/products/white-light-tent-light",
+      "retrieved_at": "2026-12-09T12:11:41+00:00",
+      "title": "Waterproof Camping Lantern – 12 LED Light for Outdoors"
+     }
+    ]
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I027.jpg"
+  },
+  {
+   "id": "I028",
+   "category": "decor",
+   "description": "brown textured notebook or pouch",
+   "brand_model": "",
+   "frame_ref": "frames/f_0054078.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": 492.0,
+    "high": 492.0,
+    "source": "Brown Small Refillable Notebook at ₹ 492/piece | Sitapura Industrial Area | Jaipur | ID: 4315486730",
+    "url": "https://www.indiamart.com/proddetail/brown-small-refillable-notebook-4315486730.html",
+    "retrieved_at": "2026-12-09T12:11:42+00:00",
+    "currency": "INR",
+    "basis": "comparable listings for 'brown textured notebook or pouch'",
+    "all_sources": [
+     {
+      "amount": 492.0,
+      "url": "https://www.indiamart.com/proddetail/brown-small-refillable-notebook-4315486730.html",
+      "retrieved_at": "2026-12-09T12:11:42+00:00",
+      "title": "Brown Small Refillable Notebook at ₹ 492/piece | Sitapura Industrial Area | Jaipur | ID: 4315486730"
+     }
+    ]
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I028.jpg"
+  },
+  {
+   "id": "I029",
+   "category": "electronics",
+   "description": "white box with electronics equipment and dangling red and black cables",
+   "brand_model": "",
+   "frame_ref": "frames/f_0054078.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I029.jpg"
+  },
+  {
+   "id": "I030",
+   "category": "electronics",
+   "description": "black electronic device with tangled wires",
+   "brand_model": "",
+   "frame_ref": "frames/f_0054078.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I030.jpg"
+  },
+  {
+   "id": "I031",
+   "category": "decor",
+   "description": "cylindrical container with white and blue sections",
+   "brand_model": "",
+   "frame_ref": "frames/f_0054078.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I031.jpg"
+  },
+  {
+   "id": "I032",
+   "category": "shelving",
+   "description": "Wooden wall cabinet with open shelf space containing various items and books",
+   "brand_model": "",
+   "frame_ref": "frames/f_0057140.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": 499.0,
+    "high": 2054.0,
+    "source": "KABINET Decorative Book Shelves Engineered Wood Open Book Shel Wooden Wall Shelf Price in India - Buy KABINET Decorative; Madhuran Riya Enginereed Wood Books Cum Display Wall Mounted Shelf Rack Shelves Set of 1 (Flowery Wenge) Engineered Wood",
+    "url": "https://www.flipkart.com/kabinet-decorative-book-shelves-engineered-wood-open-shel-wooden-wall-shelf/p/itm695ab54246b29",
+    "retrieved_at": "2026-12-09T12:11:47+00:00",
+    "currency": "INR",
+    "basis": "comparable listings for 'Wooden wall cabinet with open shelf space containing various items and books'",
+    "all_sources": [
+     {
+      "amount": 499.0,
+      "url": "https://www.flipkart.com/kabinet-decorative-book-shelves-engineered-wood-open-shel-wooden-wall-shelf/p/itm695ab54246b29",
+      "retrieved_at": "2026-12-09T12:11:47+00:00",
+      "title": "KABINET Decorative Book Shelves Engineered Wood Open Book Shel Wooden Wall Shelf Price in India - Buy KABINET Decorative"
+     },
+     {
+      "amount": 2054.0,
+      "url": "https://www.flipkart.com/madhuran-riya-enginereed-wood-books-cum-display-wall-mounted-shelf-rack-shelves-set-1-flowery-wenge-engineered-open-book/p/itm1f034133beb25",
+      "retrieved_at": "2026-12-09T12:11:48+00:00",
+      "title": "Madhuran Riya Enginereed Wood Books Cum Display Wall Mounted Shelf Rack Shelves Set of 1 (Flowery Wenge) Engineered Wood"
+     }
+    ]
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_wall",
+   "views": 1,
+   "crop_ref": "crops/I032.jpg"
+  },
+  {
+   "id": "I033",
+   "category": "decor",
+   "description": "White and blue cylindrical jar or container",
+   "brand_model": "",
+   "frame_ref": "frames/f_0057140.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I033.jpg"
+  },
+  {
+   "id": "I034",
+   "category": "electronics",
+   "description": "White electronic device or power supply box with red wire and cable plugged in",
+   "brand_model": "",
+   "frame_ref": "frames/f_0057140.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I034.jpg"
+  },
+  {
+   "id": "I035",
+   "category": "electronics",
+   "description": "Black headphones or electronic accessory tangled over the box",
+   "brand_model": "",
+   "frame_ref": "frames/f_0057140.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I035.jpg"
+  },
+  {
+   "id": "I036",
+   "category": "other",
+   "description": "White electrical outlet plate on the wall",
+   "brand_model": "",
+   "frame_ref": "frames/f_0057140.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_wall",
+   "views": 1,
+   "crop_ref": "crops/I036.jpg"
+  },
+  {
+   "id": "I037",
+   "category": "shelving",
+   "description": "white and wood-trimmed shelving unit interior with a door hinge visible on the left",
+   "brand_model": "",
+   "frame_ref": "frames/f_0060160.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I037.jpg"
+  },
+  {
+   "id": "I038",
+   "category": "appliance",
+   "description": "light blue and white cylindrical appliance or container",
+   "brand_model": "SURYA",
+   "frame_ref": "frames/f_0060160.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.9,
+   "material": "plastic",
+   "brand_evidence": "SURYA",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I038.jpg"
+  },
+  {
+   "id": "I039",
+   "category": "appliance",
+   "description": "white and blue cylindrical appliance or container",
+   "brand_model": "",
+   "frame_ref": "frames/f_0060160.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "plastic",
+   "brand_evidence": "",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I039.jpg"
+  },
+  {
+   "id": "I040",
+   "category": "electronics",
+   "description": "white box containing electronic equipment with a USB cable plugged into it",
+   "brand_model": "",
+   "frame_ref": "frames/f_0060160.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "cardboard and plastic",
+   "brand_evidence": "",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I040.jpg"
+  },
+  {
+   "id": "I041",
+   "category": "electronics",
+   "description": "black carrying case with headphones and wires",
+   "brand_model": "",
+   "frame_ref": "frames/f_0060160.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": 35.0,
+    "high": 649.0,
+    "source": "CYPAT Cable Storage Bag for Charger,Earphone &amp; Data Cable,Portable Solution for Travel Black - Price in India | Flip; Fabric Black Square Case Headphone Bluetooth Earphone Cable Storage Box, For Office at ₹ 35/1 pc in Kolkata; AirCase EVA Hard Shell Headphone Carrying Case",
+    "url": "https://www.indiamart.com/proddetail/square-case-headphone-bluetooth-earphone-cable-storage-box-21752357855.html",
+    "retrieved_at": "2026-12-09T12:12:52+00:00",
+    "currency": "INR",
+    "basis": "comparable listings for 'fabric and plastic black carrying case with headphones and wires'",
+    "all_sources": [
+     {
+      "amount": 235.0,
+      "url": "https://www.flipkart.com/cypat-cable-storage-bag-charger-earphone-data-cable-portable-solution-travel/p/itm4d358aad7ca00",
+      "retrieved_at": "2026-12-09T12:12:50+00:00",
+      "title": "CYPAT Cable Storage Bag for Charger,Earphone &amp; Data Cable,Portable Solution for Travel Black - Price in India | Flip"
+     },
+     {
+      "amount": 35.0,
+      "url": "https://www.indiamart.com/proddetail/square-case-headphone-bluetooth-earphone-cable-storage-box-21752357855.html",
+      "retrieved_at": "2026-12-09T12:12:52+00:00",
+      "title": "Fabric Black Square Case Headphone Bluetooth Earphone Cable Storage Box, For Office at ₹ 35/1 pc in Kolkata"
+     },
+     {
+      "amount": 649.0,
+      "url": "https://aircase.in/products/eva-hard-shell-headphone-case",
+      "retrieved_at": "2026-12-09T12:12:54+00:00",
+      "title": "AirCase EVA Hard Shell Headphone Carrying Case"
+     }
+    ]
+   },
+   "confidence": 0.6,
+   "material": "fabric and plastic",
+   "brand_evidence": "",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I041.jpg"
+  },
+  {
+   "id": "I042",
+   "category": "decor",
+   "description": "brown textured rectangular coaster or mat set",
+   "brand_model": "",
+   "frame_ref": "frames/f_0060160.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": 349.0,
+    "high": 999.0,
+    "source": "Shop Set of 4 Brown Croco Texture Faux Leather Coasters - at Best Price Online in India; prento.in",
+    "url": "https://prento.in/Leather-Heritage-Design-Brown-Coaster-Set-Of-6/catalogue/rptkxUP5Iies/Sn8MXFn7",
+    "retrieved_at": "2026-12-09T12:13:13+00:00",
+    "currency": "INR",
+    "basis": "comparable listings for 'leather or cork brown textured rectangular coaster or mat set'",
+    "all_sources": [
+     {
+      "amount": 999.0,
+      "url": "https://www.purehomeandliving.com/products/set-of-4-brown-croco-texture-faux-leather-coasters-8907895136147",
+      "retrieved_at": "2026-12-09T12:13:08+00:00",
+      "title": "Shop Set of 4 Brown Croco Texture Faux Leather Coasters - at Best Price Online in India"
+     },
+     {
+      "amount": 349.0,
+      "url": "https://prento.in/Leather-Heritage-Design-Brown-Coaster-Set-Of-6/catalogue/rptkxUP5Iies/Sn8MXFn7",
+      "retrieved_at": "2026-12-09T12:13:13+00:00",
+      "title": "prento.in"
+     }
+    ]
+   },
+   "confidence": 0.6,
+   "material": "leather or cork",
+   "brand_evidence": "",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I042.jpg"
+  },
+  {
+   "id": "I043",
+   "category": "shelving",
+   "description": "White shelving unit with compartments, containing books and electronics.",
+   "brand_model": "",
+   "frame_ref": "frames/f_0082076.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I043.jpg"
+  },
+  {
+   "id": "I044",
+   "category": "electronics",
+   "description": "Black electronic device with tangled black cables and a red cord attached.",
+   "brand_model": "",
+   "frame_ref": "frames/f_0082076.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I044.jpg"
+  },
+  {
+   "id": "I045",
+   "category": "decor",
+   "description": "White rectangular box with metal rivets.",
+   "brand_model": "",
+   "frame_ref": "frames/f_0082076.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I045.jpg"
+  },
+  {
+   "id": "I046",
+   "category": "shelving",
+   "description": "White shelf unit inside a cabinet",
+   "brand_model": "",
+   "frame_ref": "frames/f_0091094.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": 1371.0,
+    "high": 1990.0,
+    "source": "IKEA Wall shelf, white30x26 cm (11 3/4x10 1/4 &quot;) Particle Board Wall Shelf Price in India - Buy IKEA Wall shelf, wh; Buy Shelf Units at Best Price | IKEA  - IKEA",
+    "url": "https://www.flipkart.com/ikea-wall-shelf-white30x26-cm-11-3-4x10-1-4-particle-board-shelf/p/itmb8e903b3ed561",
+    "retrieved_at": "2026-12-09T12:13:13+00:00",
+    "currency": "INR",
+    "basis": "comparable listings for 'White shelf unit inside a cabinet'",
+    "all_sources": [
+     {
+      "amount": 1371.0,
+      "url": "https://www.flipkart.com/ikea-wall-shelf-white30x26-cm-11-3-4x10-1-4-particle-board-shelf/p/itmb8e903b3ed561",
+      "retrieved_at": "2026-12-09T12:13:13+00:00",
+      "title": "IKEA Wall shelf, white30x26 cm (11 3/4x10 1/4 &quot;) Particle Board Wall Shelf Price in India - Buy IKEA Wall shelf, wh"
+     },
+     {
+      "amount": 1990.0,
+      "url": "https://www.ikea.com/in/en/cat/shelving-units-11465/",
+      "retrieved_at": "2026-12-09T12:13:14+00:00",
+      "title": "Buy Shelf Units at Best Price | IKEA  - IKEA"
+     }
+    ]
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I046.jpg"
+  },
+  {
+   "id": "I047",
+   "category": "decor",
+   "description": "White cardboard box",
+   "brand_model": "",
+   "frame_ref": "frames/f_0091094.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": 403.0,
+    "high": 1261.0,
+    "source": "K K Industrial Corrugated Cardboard Flat White Corrugated Sturdy Box, Size : 6&quot;L x 4”W x 2&quot;H Packaging Box Pri; Varda Triple Wall Carton Paper 3 PLY 10X10X10 WHITE BOXES 25 PCS FOR SHIPPING/MOVING STORAGE etc. Packaging Box Price in",
+    "url": "https://www.flipkart.com/k-industrial-corrugated-cardboard-flat-white-sturdy-shipping-boxes-size-6-l-x-4w-2-h-packaging-box/p/itm1c582c512c9aa",
+    "retrieved_at": "2026-12-09T12:12:33+00:00",
+    "currency": "INR",
+    "basis": "comparable listings for 'White cardboard box'",
+    "all_sources": [
+     {
+      "amount": 403.0,
+      "url": "https://www.flipkart.com/k-industrial-corrugated-cardboard-flat-white-sturdy-shipping-boxes-size-6-l-x-4w-2-h-packaging-box/p/itm1c582c512c9aa",
+      "retrieved_at": "2026-12-09T12:12:33+00:00",
+      "title": "K K Industrial Corrugated Cardboard Flat White Corrugated Sturdy Box, Size : 6&quot;L x 4”W x 2&quot;H Packaging Box Pri"
+     },
+     {
+      "amount": 1261.0,
+      "url": "https://www.flipkart.com/varda-triple-wall-carton-paper-3-ply-10x10x10-white-boxes-50-pcs-shipping-moving-storage-etc-packaging-box/p/itm62694ca435113",
+      "retrieved_at": "2026-12-09T12:12:38+00:00",
+      "title": "Varda Triple Wall Carton Paper 3 PLY 10X10X10 WHITE BOXES 25 PCS FOR SHIPPING/MOVING STORAGE etc. Packaging Box Price in"
+     }
+    ]
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I047.jpg"
+  },
+  {
+   "id": "I048",
+   "category": "electronics",
+   "description": "Black electronics device or charger with wires and cables",
+   "brand_model": "",
+   "frame_ref": "frames/f_0091094.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "on_shelf",
+   "views": 1,
+   "crop_ref": "crops/I048.jpg"
+  },
+  {
+   "id": "I049",
+   "category": "shelving",
+   "description": "White wooden bookshelf with multiple shelves",
+   "brand_model": "",
+   "frame_ref": "frames/f_0097089.jpg",
+   "dimensions_cm": {
+    "w": null,
+    "h": null,
+    "d": null
+   },
+   "status": "range",
+   "replacement_cost": {
+    "low": null,
+    "high": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "currency": "INR",
+    "basis": "",
+    "all_sources": []
+   },
+   "confidence": 0.6,
+   "material": "",
+   "brand_evidence": "",
+   "mount": "floor",
+   "views": 1,
+   "crop_ref": "crops/I049.jpg"
+  }
+ ],
+ "totals": {
+  "book_count": 80,
+  "books_identified": 22,
+  "books_unidentified": 58,
+  "shelf_run_m": 78.61,
+  "books_replacement_cost": 18361.92,
+  "books_used_value": 9017.86,
+  "items_replacement_cost_low": 84699.0,
+  "items_replacement_cost_high": 124764.0,
+  "excluded_from_totals": 40,
+  "currency": "INR"
+ },
+ "review_queue": [
+  {
+   "ref_id": "B001",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B001",
+   "reason": "replacement_cost converted from USD (no local listing found)"
+  },
+  {
+   "ref_id": "B001",
+   "reason": "used_value converted from USD (no local listing found)"
+  },
+  {
+   "ref_id": "B002",
+   "reason": "unidentified: no catalogue match above 88 for 'BIOLOGY'"
+  },
+  {
+   "ref_id": "B002",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B003",
+   "reason": "identification confidence 0.6"
+  },
+  {
+   "ref_id": "B003",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B003",
+   "reason": "needs appraisal: price 8488 INR above appraisal threshold 5000; excluded from totals"
+  },
+  {
+   "ref_id": "B004",
+   "reason": "unidentified: no catalogue match above 88 for 'MAT'"
+  },
+  {
+   "ref_id": "B004",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B005",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B005",
+   "reason": "replacement_cost converted from USD (no local listing found)"
+  },
+  {
+   "ref_id": "B005",
+   "reason": "used_value converted from USD (no local listing found)"
+  },
+  {
+   "ref_id": "B006",
+   "reason": "unidentified: no catalogue match above 88 for 'CHEMISTRY VOLUME - 1'"
+  },
+  {
+   "ref_id": "B006",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B007",
+   "reason": "unidentified: no catalogue match above 88 for 'PHYSICS VOLUME - 1'"
+  },
+  {
+   "ref_id": "B007",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B008",
+   "reason": "unidentified: no catalogue match above 88 for 'OMPUTER SCIENCE'"
+  },
+  {
+   "ref_id": "B008",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B009",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B009",
+   "reason": "replacement_cost converted from USD (no local listing found)"
+  },
+  {
+   "ref_id": "B009",
+   "reason": "used_value converted from USD (no local listing found)"
+  },
+  {
+   "ref_id": "B010",
+   "reason": "unidentified: no catalogue match above 88 for 'ctronics'"
+  },
+  {
+   "ref_id": "B010",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B011",
+   "reason": "unidentified: no catalogue match above 88 for 'jiyaankala'"
+  },
+  {
+   "ref_id": "B011",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B012",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B012",
+   "reason": "replacement_cost converted from USD (no local listing found)"
+  },
+  {
+   "ref_id": "B012",
+   "reason": "used_value converted from USD (no local listing found)"
+  },
+  {
+   "ref_id": "B013",
+   "reason": "unidentified: no catalogue match above 88 for 'Jivankalä'"
+  },
+  {
+   "ref_id": "B013",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B014",
+   "reason": "unidentified: no catalogue match above 88 for 'Jīvankalä'"
+  },
+  {
+   "ref_id": "B014",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B015",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B016",
+   "reason": "unidentified: no catalogue match above 88 for 'Basic Electrical and Electronics Engineering'"
+  },
+  {
+   "ref_id": "B016",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B017",
+   "reason": "unidentified: no catalogue match above 88 for 'Transforms and Partial Differential Equations'"
+  },
+  {
+   "ref_id": "B017",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B018",
+   "reason": "unidentified: no catalogue match above 88 for 'தமரம்லல் தொலைக் காட்சித் தொடர்புப் பொறியியல் - 2020'"
+  },
+  {
+   "ref_id": "B018",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B019",
+   "reason": "unidentified: no catalogue match above 88 for 'வளரும் அறிவியல்'"
+  },
+  {
+   "ref_id": "B019",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B020",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B020",
+   "reason": "replacement_cost converted from USD (no local listing found)"
+  },
+  {
+   "ref_id": "B020",
+   "reason": "used_value converted from USD (no local listing found)"
+  },
+  {
+   "ref_id": "B021",
+   "reason": "identification confidence 0.6"
+  },
+  {
+   "ref_id": "B021",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B021",
+   "reason": "used_value converted from USD (no local listing found)"
+  },
+  {
+   "ref_id": "B022",
+   "reason": "unidentified: no catalogue match above 88 for 'Basic Electrical and Electronics Engineering'"
+  },
+  {
+   "ref_id": "B022",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B023",
+   "reason": "unidentified: no catalogue match above 88 for 'Foundation of Data Structures'"
+  },
+  {
+   "ref_id": "B023",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B024",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B024",
+   "reason": "used_value converted from USD (no local listing found)"
+  },
+  {
+   "ref_id": "B024",
+   "reason": "used price found was dearer than new; used value capped at replacement, check the edition"
+  },
+  {
+   "ref_id": "B025",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B025",
+   "reason": "no new price found in any market; excluded from that total"
+  },
+  {
+   "ref_id": "B025",
+   "reason": "no used price found in any market; excluded from that total"
+  },
+  {
+   "ref_id": "B026",
+   "reason": "identification confidence 0.6"
+  },
+  {
+   "ref_id": "B026",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B026",
+   "reason": "replacement_cost converted from USD (no local listing found)"
+  },
+  {
+   "ref_id": "B026",
+   "reason": "used_value converted from USD (no local listing found)"
+  },
+  {
+   "ref_id": "B027",
+   "reason": "unidentified: spine not legible"
+  },
+  {
+   "ref_id": "B027",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B028",
+   "reason": "unidentified: spine not legible"
+  },
+  {
+   "ref_id": "B028",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B029",
+   "reason": "unidentified: spine not legible"
+  },
+  {
+   "ref_id": "B029",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B030",
+   "reason": "unidentified: spine not legible"
+  },
+  {
+   "ref_id": "B030",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B031",
+   "reason": "unidentified: spine not legible"
+  },
+  {
+   "ref_id": "B031",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B032",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B033",
+   "reason": "unidentified: no catalogue match above 88 for 'Transforms and Partial Differential Equations'"
+  },
+  {
+   "ref_id": "B033",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B034",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B034",
+   "reason": "replacement_cost converted from USD (no local listing found)"
+  },
+  {
+   "ref_id": "B034",
+   "reason": "used_value converted from USD (no local listing found)"
+  },
+  {
+   "ref_id": "B035",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B035",
+   "reason": "no new price found in any market; excluded from that total"
+  },
+  {
+   "ref_id": "B035",
+   "reason": "no used price found in any market; excluded from that total"
+  },
+  {
+   "ref_id": "B036",
+   "reason": "unidentified: no catalogue match above 88 for 'BASIC ELECTRICAL AND ELECTRONICS ENGINEERING THE MAN OF THE WORLDS'"
+  },
+  {
+   "ref_id": "B036",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B037",
+   "reason": "unidentified: spine not legible"
+  },
+  {
+   "ref_id": "B037",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B038",
+   "reason": "unidentified: spine not legible"
+  },
+  {
+   "ref_id": "B038",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B039",
+   "reason": "unidentified: no catalogue match above 88 for 'मोक्षमाला'"
+  },
+  {
+   "ref_id": "B039",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B040",
+   "reason": "unidentified: no catalogue match above 88 for 'मोक्षमाला'"
+  },
+  {
+   "ref_id": "B040",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B041",
+   "reason": "unidentified: no catalogue match above 88 for 'जीवनकला'"
+  },
+  {
+   "ref_id": "B041",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B042",
+   "reason": "unidentified: spine not legible"
+  },
+  {
+   "ref_id": "B042",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B043",
+   "reason": "unidentified: no catalogue match above 88 for 'தமிழில் அறிவியல் கருத்தரங்கம் - 2020'"
+  },
+  {
+   "ref_id": "B043",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B044",
+   "reason": "unidentified: no catalogue match above 88 for '50550'"
+  },
+  {
+   "ref_id": "B044",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B045",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B045",
+   "reason": "no new price found in any market; excluded from that total"
+  },
+  {
+   "ref_id": "B045",
+   "reason": "no used price found in any market; excluded from that total"
+  },
+  {
+   "ref_id": "B046",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B046",
+   "reason": "needs appraisal: price 8488 INR above appraisal threshold 5000; excluded from totals"
+  },
+  {
+   "ref_id": "B047",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B047",
+   "reason": "no new price found in any market; excluded from that total"
+  },
+  {
+   "ref_id": "B047",
+   "reason": "no used price found in any market; excluded from that total"
+  },
+  {
+   "ref_id": "B048",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B048",
+   "reason": "needs appraisal: price 5966 INR above appraisal threshold 5000; excluded from totals"
+  },
+  {
+   "ref_id": "B049",
+   "reason": "identification confidence 0.6"
+  },
+  {
+   "ref_id": "B049",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B049",
+   "reason": "used_value converted from USD (no local listing found)"
+  },
+  {
+   "ref_id": "B049",
+   "reason": "used_value is a median of only 4 listings"
+  },
+  {
+   "ref_id": "B049",
+   "reason": "used price found was dearer than new; used value capped at replacement, check the edition"
+  },
+  {
+   "ref_id": "B050",
+   "reason": "unidentified: no catalogue match above 88 for 'பொறியியல் கணிதவியல் பகுதி வேறுபாட்டு சமன்பாடுகள் - 2020'"
+  },
+  {
+   "ref_id": "B050",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B051",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B051",
+   "reason": "replacement_cost converted from USD (no local listing found)"
+  },
+  {
+   "ref_id": "B051",
+   "reason": "used_value converted from USD (no local listing found)"
+  },
+  {
+   "ref_id": "B052",
+   "reason": "unidentified: no catalogue match above 88 for 'ELECTRONIC ENGINEERING'"
+  },
+  {
+   "ref_id": "B052",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B053",
+   "reason": "unidentified: no catalogue match above 88 for 'Veerarajan'"
+  },
+  {
+   "ref_id": "B053",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B054",
+   "reason": "unidentified: no catalogue match above 88 for 'Thirod ... Veenarajan Mc Graw Hill Education'"
+  },
+  {
+   "ref_id": "B054",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B055",
+   "reason": "unidentified: no catalogue match above 88 for 'நாட்குறிப்பு - 2020'"
+  },
+  {
+   "ref_id": "B055",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B056",
+   "reason": "unidentified: no catalogue match above 88 for 'Diari'"
+  },
+  {
+   "ref_id": "B056",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B057",
+   "reason": "unidentified: spine not legible"
+  },
+  {
+   "ref_id": "B057",
+   "reason": "no metric scale for this shelf (no shelf marker in view) or spine cut off in every view: dimensions blank"
+  },
+  {
+   "ref_id": "B058",
+   "reason": "unidentified: no catalogue match above 88 for 'तत्त्वज्ञान'"
+  },
+  {
+   "ref_id": "B059",
+   "reason": "unidentified: no catalogue match above 88 for 'तत्त्वज्ञान'"
+  },
+  {
+   "ref_id": "B060",
+   "reason": "unidentified: no catalogue match above 88 for 'मोक्षमाला तत्त्वज्ञान'"
+  },
+  {
+   "ref_id": "B061",
+   "reason": "unidentified: no catalogue match above 88 for 'मोक्षमाला जीवनकला'"
+  },
+  {
+   "ref_id": "B062",
+   "reason": "unidentified: no catalogue match above 88 for 'जीवनकला'"
+  },
+  {
+   "ref_id": "B063",
+   "reason": "unidentified: spine not legible"
+  },
+  {
+   "ref_id": "B064",
+   "reason": "unidentified: no catalogue match above 88 for 'அரசின்சைக்கிள் - 2020'"
+  },
+  {
+   "ref_id": "B065",
+   "reason": "unidentified: no catalogue match above 88 for 'Diary 2017 MATHEMATICS'"
+  },
+  {
+   "ref_id": "B066",
+   "reason": "unidentified: no catalogue match above 88 for 'MATHEMATICS CHEMISTRY'"
+  },
+  {
+   "ref_id": "B067",
+   "reason": "unidentified: no catalogue match above 88 for 'VOLUME-1 MATHEMATICS'"
+  },
+  {
+   "ref_id": "B068",
+   "reason": "unidentified: no catalogue match above 88 for 'COMPUTER SCIENCE PHYSICS'"
+  },
+  {
+   "ref_id": "B069",
+   "reason": "unidentified: spine not legible"
+  },
+  {
+   "ref_id": "B070",
+   "reason": "unidentified: spine not legible"
+  },
+  {
+   "ref_id": "B071",
+   "reason": "unidentified: no catalogue match above 88 for 'VOLUME-II MATHEMATICS XI Volume 1'"
+  },
+  {
+   "ref_id": "B072",
+   "reason": "no new price found in any market; excluded from that total"
+  },
+  {
+   "ref_id": "B072",
+   "reason": "no used price found in any market; excluded from that total"
+  },
+  {
+   "ref_id": "B073",
+   "reason": "needs appraisal: price 8488 INR above appraisal threshold 5000; excluded from totals"
+  },
+  {
+   "ref_id": "B074",
+   "reason": "unidentified: no catalogue match above 88 for 'XI PHYSICS VOLUME-1 CHEMISTRY'"
+  },
+  {
+   "ref_id": "B075",
+   "reason": "unidentified: spine not legible"
+  },
+  {
+   "ref_id": "B076",
+   "reason": "unidentified: no catalogue match above 88 for 'Third edition Veerarajan Mc Graw Hill Education'"
+  },
+  {
+   "ref_id": "B077",
+   "reason": "unidentified: no catalogue match above 88 for 'திவ்யபிரபந்தம் மூலமும் உரையும் அச்சுக்கோப்பு - 2020'"
+  },
+  {
+   "ref_id": "B078",
+   "reason": "unidentified: no catalogue match above 88 for 'VOLUME-2 MATHEMATICS'"
+  },
+  {
+   "ref_id": "B079",
+   "reason": "unidentified: no catalogue match above 88 for 'VOLUME-1 COMPUTER SCIENCE'"
+  },
+  {
+   "ref_id": "B080",
+   "reason": "unidentified: spine not legible"
+  },
+  {
+   "ref_id": "I001",
+   "reason": "range from a single comparable listing"
+  },
+  {
+   "ref_id": "I001",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I002",
+   "reason": "price search failed (ReadTimeout): The read operation timed out"
+  },
+  {
+   "ref_id": "I002",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I003",
+   "reason": "price search failed (ServerError): 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL'}}"
+  },
+  {
+   "ref_id": "I003",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I004",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I005",
+   "reason": "range from a single comparable listing"
+  },
+  {
+   "ref_id": "I005",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I006",
+   "reason": "price search failed (ReadTimeout): The read operation timed out"
+  },
+  {
+   "ref_id": "I006",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I007",
+   "reason": "range from a single comparable listing"
+  },
+  {
+   "ref_id": "I007",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I008",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I009",
+   "reason": "range from a single comparable listing"
+  },
+  {
+   "ref_id": "I009",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I010",
+   "reason": "price search failed (ReadTimeout): The read operation timed out"
+  },
+  {
+   "ref_id": "I010",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I011",
+   "reason": "price search failed (ReadTimeout): The read operation timed out"
+  },
+  {
+   "ref_id": "I011",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I012",
+   "reason": "price search failed (ReadTimeout): The read operation timed out"
+  },
+  {
+   "ref_id": "I012",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I013",
+   "reason": "price search failed (ReadTimeout): The read operation timed out"
+  },
+  {
+   "ref_id": "I013",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I014",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I015",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I016",
+   "reason": "price search failed (ReadTimeout): The read operation timed out"
+  },
+  {
+   "ref_id": "I016",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I017",
+   "reason": "price search failed (ServerError): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status':"
+  },
+  {
+   "ref_id": "I017",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I018",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I019",
+   "reason": "price search failed (ServerError): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status':"
+  },
+  {
+   "ref_id": "I019",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I020",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I021",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I022",
+   "reason": "price search failed (ReadTimeout): The read operation timed out"
+  },
+  {
+   "ref_id": "I022",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I023",
+   "reason": "price search failed (ReadTimeout): The read operation timed out"
+  },
+  {
+   "ref_id": "I023",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I024",
+   "reason": "price search failed (ReadTimeout): The read operation timed out"
+  },
+  {
+   "ref_id": "I024",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I025",
+   "reason": "no retailer page with a machine-readable price found; excluded from totals"
+  },
+  {
+   "ref_id": "I025",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I026",
+   "reason": "price search failed (ReadTimeout): The read operation timed out"
+  },
+  {
+   "ref_id": "I026",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I027",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I028",
+   "reason": "range from a single comparable listing"
+  },
+  {
+   "ref_id": "I028",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I029",
+   "reason": "no retailer page with a machine-readable price found; excluded from totals"
+  },
+  {
+   "ref_id": "I029",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I030",
+   "reason": "price search failed (ServerError): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status':"
+  },
+  {
+   "ref_id": "I030",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I031",
+   "reason": "price search failed (ServerError): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status':"
+  },
+  {
+   "ref_id": "I031",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I032",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I033",
+   "reason": "price search failed (ServerError): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status':"
+  },
+  {
+   "ref_id": "I033",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I034",
+   "reason": "no retailer page with a machine-readable price found; excluded from totals"
+  },
+  {
+   "ref_id": "I034",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I035",
+   "reason": "price search failed (ServerError): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status':"
+  },
+  {
+   "ref_id": "I035",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I036",
+   "reason": "price search failed (ServerError): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status':"
+  },
+  {
+   "ref_id": "I036",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I037",
+   "reason": "price search failed (ReadTimeout): The read operation timed out"
+  },
+  {
+   "ref_id": "I037",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I038",
+   "reason": "no retailer page with a machine-readable price found; excluded from totals"
+  },
+  {
+   "ref_id": "I038",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I039",
+   "reason": "price search failed (ReadTimeout): The read operation timed out"
+  },
+  {
+   "ref_id": "I039",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I040",
+   "reason": "price search failed (ReadTimeout): The read operation timed out"
+  },
+  {
+   "ref_id": "I040",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I041",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I042",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I043",
+   "reason": "price search failed (ReadTimeout): The read operation timed out"
+  },
+  {
+   "ref_id": "I043",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I044",
+   "reason": "no retailer page with a machine-readable price found; excluded from totals"
+  },
+  {
+   "ref_id": "I044",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I045",
+   "reason": "no retailer page with a machine-readable price found; excluded from totals"
+  },
+  {
+   "ref_id": "I045",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I046",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I047",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I048",
+   "reason": "no retailer page with a machine-readable price found; excluded from totals"
+  },
+  {
+   "ref_id": "I048",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "I049",
+   "reason": "no retailer page with a machine-readable price found; excluded from totals"
+  },
+  {
+   "ref_id": "I049",
+   "reason": "not on a marked plane (free-standing): dimensions not measured"
+  },
+  {
+   "ref_id": "room",
+   "reason": "fewer than two adjacent walls measured: floor area not computed"
+  },
+  {
+   "ref_id": "room",
+   "reason": "no floor-to-ceiling corner pair seen on a marked wall: height not measured"
+  },
+  {
+   "ref_id": "capture",
+   "reason": "cabinet doors are closed"
+  },
+  {
+   "ref_id": "capture",
+   "reason": "cabinet doors are closed, obstructing the view of the bookshelf"
+  },
+  {
+   "ref_id": "capture",
+   "reason": "hand obscures books on top shelf"
+  },
+  {
+   "ref_id": "capture",
+   "reason": "no books are visible in the image"
+  },
+  {
+   "ref_id": "capture",
+   "reason": "no books visible"
+  },
+  {
+   "ref_id": "capture",
+   "reason": "no books visible in image"
+  },
+  {
+   "ref_id": "capture",
+   "reason": "no books visible in the image"
+  },
+  {
+   "ref_id": "capture",
+   "reason": "spines mostly obscured"
+  },
+  {
+   "ref_id": "capture",
+   "reason": "spines mostly obscured by cabinet doors"
+  },
+  {
+   "ref_id": "capture",
+   "reason": "spines mostly obscured inside closed cabinet with small glass cutouts"
+  },
+  {
+   "ref_id": "capture",
+   "reason": "spines too small to read, move closer"
+  }
+ ],
+ "second_country_pricing": [
+  {
+   "id": "B001",
+   "title": "Physics",
+   "country": "US",
+   "replacement_cost": {
+    "amount": 24.39,
+    "currency": "USD",
+    "source": "AbeBooks (median of 10 cheapest new softcover listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Physics&an=Aristotle&sortby=17&n=100121501&bi=s",
+    "retrieved_at": "2026-12-09T12:05:48+00:00",
+    "converted": false,
+    "listings_used": [
+     "30973807868",
+     "17095106796",
+     "32233365594",
+     "30046727098",
+     "31444611713",
+     "32243486276",
+     "17095106797",
+     "32169353767",
+     "30867726212",
+     "32421207568"
+    ]
+   },
+   "used_value": {
+    "amount": 11.56,
+    "currency": "USD",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Physics&an=Aristotle&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:05:49+00:00",
+    "condition_assumed": "Good (median of 9 used copies graded asnew, fine, good, verygood)",
+    "converted": false,
+    "listings_used": [
+     "31768293629",
+     "31890837003",
+     "32490248703",
+     "31884109282",
+     "30324813957",
+     "30281409877",
+     "32280281314",
+     "32459716268",
+     "31880223902"
+    ]
+   },
+   "needs_appraisal": false
+  },
+  {
+   "id": "B001",
+   "title": "Physics",
+   "country": "US",
+   "replacement_cost": {
+    "amount": 24.39,
+    "currency": "USD",
+    "source": "AbeBooks (median of 10 cheapest new softcover listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Physics&an=Aristotle&sortby=17&n=100121501&bi=s",
+    "retrieved_at": "2026-12-09T12:05:48+00:00",
+    "converted": false,
+    "listings_used": [
+     "30973807868",
+     "17095106796",
+     "32233365594",
+     "30046727098",
+     "31444611713",
+     "32243486276",
+     "17095106797",
+     "32169353767",
+     "30867726212",
+     "32421207568"
+    ]
+   },
+   "used_value": {
+    "amount": 11.56,
+    "currency": "USD",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Physics&an=Aristotle&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:05:49+00:00",
+    "condition_assumed": "Good (median of 9 used copies graded asnew, fine, good, verygood)",
+    "converted": false,
+    "listings_used": [
+     "31768293629",
+     "31890837003",
+     "32490248703",
+     "31884109282",
+     "30324813957",
+     "30281409877",
+     "32280281314",
+     "32459716268",
+     "31880223902"
+    ]
+   },
+   "needs_appraisal": false
+  },
+  {
+   "id": "B001",
+   "title": "Physics",
+   "country": "US",
+   "replacement_cost": {
+    "amount": 24.39,
+    "currency": "USD",
+    "source": "AbeBooks (median of 10 cheapest new softcover listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Physics&an=Aristotle&sortby=17&n=100121501&bi=s",
+    "retrieved_at": "2026-12-09T12:05:48+00:00",
+    "converted": false,
+    "listings_used": [
+     "30973807868",
+     "17095106796",
+     "32233365594",
+     "30046727098",
+     "31444611713",
+     "32243486276",
+     "17095106797",
+     "32169353767",
+     "30867726212",
+     "32421207568"
+    ]
+   },
+   "used_value": {
+    "amount": 11.56,
+    "currency": "USD",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Physics&an=Aristotle&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:05:49+00:00",
+    "condition_assumed": "Good (median of 9 used copies graded asnew, fine, good, verygood)",
+    "converted": false,
+    "listings_used": [
+     "31768293629",
+     "31890837003",
+     "32490248703",
+     "31884109282",
+     "30324813957",
+     "30281409877",
+     "32280281314",
+     "32459716268",
+     "31880223902"
+    ]
+   },
+   "needs_appraisal": false
+  },
+  {
+   "id": "B012",
+   "title": "A Master of Djinn",
+   "country": "US",
+   "replacement_cost": {
+    "amount": 14.0,
+    "currency": "USD",
+    "source": "AbeBooks (median of 10 cheapest new softcover listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Master+of+Djinn&an=P.+Dj%C3%A8l%C3%AD+Clark&sortby=17&n=100121501&bi=s",
+    "retrieved_at": "2026-12-09T12:06:08+00:00",
+    "converted": false,
+    "listings_used": [
+     "30987497801",
+     "31528300796",
+     "31479223190",
+     "31161231971",
+     "32368209576",
+     "31249582509",
+     "30982449343",
+     "32233724492",
+     "30986354307",
+     "31002490942"
+    ]
+   },
+   "used_value": {
+    "amount": 9.49,
+    "currency": "USD",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Master+of+Djinn&an=P.+Dj%C3%A8l%C3%AD+Clark&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:06:09+00:00",
+    "condition_assumed": "Good (median of 24 used copies graded asnew, fair, fine, good, verygood)",
+    "converted": false,
+    "listings_used": [
+     "30988134428",
+     "32482626844",
+     "32543119824",
+     "31297430578",
+     "32014075577",
+     "31161223865",
+     "31249581615",
+     "31002642063",
+     "32525390318",
+     "31248583723",
+     "32570141454",
+     "32479044776",
+     "31860173779",
+     "31599806975",
+     "32563529243",
+     "32562836991",
+     "32527820248",
+     "32499667390",
+     "32572266022",
+     "32573023905",
+     "32525555903",
+     "32551779175",
+     "32567827103",
+     "32145958274"
+    ]
+   },
+   "needs_appraisal": false
+  },
+  {
+   "id": "B015",
+   "title": "The War of the Worlds",
+   "country": "US",
+   "replacement_cost": {
+    "amount": 4.52,
+    "currency": "USD",
+    "source": "AbeBooks (median of 10 cheapest new softcover listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=War+of+the+Worlds&an=H.+G.+Wells&sortby=17&n=100121501&bi=s",
+    "retrieved_at": "2026-12-09T12:13:30+00:00",
+    "converted": false,
+    "listings_used": [
+     "32463236463",
+     "32514439243",
+     "32182889555",
+     "32574064665",
+     "32445525133",
+     "30713441636",
+     "32219956662",
+     "32219960731",
+     "32234268219",
+     "32370401859"
+    ]
+   },
+   "used_value": {
+    "amount": 4.0,
+    "currency": "USD",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=War+of+the+Worlds&an=H.+G.+Wells&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:13:31+00:00",
+    "condition_assumed": "Good (median of 23 used copies graded asnew, good, verygood)",
+    "converted": false,
+    "listings_used": [
+     "30940153023",
+     "22518172651",
+     "22396444046",
+     "31146687593",
+     "31150932284",
+     "32484214619",
+     "32071669145",
+     "32520057493",
+     "32574085648",
+     "31551715840",
+     "32218419155",
+     "32268444091",
+     "32350610917",
+     "32413576964",
+     "32217874526",
+     "22620809583",
+     "32303444339",
+     "32228545023",
+     "32075891580",
+     "30872606870",
+     "32456012407",
+     "32455412463",
+     "32263451270"
+    ]
+   },
+   "needs_appraisal": false
+  },
+  {
+   "id": "B012",
+   "title": "A Master of Djinn",
+   "country": "US",
+   "replacement_cost": {
+    "amount": 14.0,
+    "currency": "USD",
+    "source": "AbeBooks (median of 10 cheapest new softcover listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Master+of+Djinn&an=P.+Dj%C3%A8l%C3%AD+Clark&sortby=17&n=100121501&bi=s",
+    "retrieved_at": "2026-12-09T12:06:08+00:00",
+    "converted": false,
+    "listings_used": [
+     "30987497801",
+     "31528300796",
+     "31479223190",
+     "31161231971",
+     "32368209576",
+     "31249582509",
+     "30982449343",
+     "32233724492",
+     "30986354307",
+     "31002490942"
+    ]
+   },
+   "used_value": {
+    "amount": 9.49,
+    "currency": "USD",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Master+of+Djinn&an=P.+Dj%C3%A8l%C3%AD+Clark&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:06:09+00:00",
+    "condition_assumed": "Good (median of 24 used copies graded asnew, fair, fine, good, verygood)",
+    "converted": false,
+    "listings_used": [
+     "30988134428",
+     "32482626844",
+     "32543119824",
+     "31297430578",
+     "32014075577",
+     "31161223865",
+     "31249581615",
+     "31002642063",
+     "32525390318",
+     "31248583723",
+     "32570141454",
+     "32479044776",
+     "31860173779",
+     "31599806975",
+     "32563529243",
+     "32562836991",
+     "32527820248",
+     "32499667390",
+     "32572266022",
+     "32573023905",
+     "32525555903",
+     "32551779175",
+     "32567827103",
+     "32145958274"
+    ]
+   },
+   "needs_appraisal": false
+  },
+  {
+   "id": "B021",
+   "title": "The man who fell in love with the moon",
+   "country": "US",
+   "replacement_cost": {
+    "amount": 15.29,
+    "currency": "USD",
+    "source": "AbeBooks (median of 10 cheapest new softcover listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=man+who+fell+in+love+with+the+moon&an=Tom+Spanbauer&sortby=17&n=100121501&bi=s",
+    "retrieved_at": "2026-12-09T12:06:12+00:00",
+    "converted": false,
+    "listings_used": [
+     "32262513112",
+     "32236844717",
+     "31818413666",
+     "30552387940",
+     "31426825385",
+     "31293401837",
+     "30766595419",
+     "30556051361",
+     "30640415593",
+     "32180155148"
+    ]
+   },
+   "used_value": {
+    "amount": 7.88,
+    "currency": "USD",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=man+who+fell+in+love+with+the+moon&an=Tom+Spanbauer&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:06:13+00:00",
+    "condition_assumed": "Good (median of 6 used copies graded fine, good, verygood)",
+    "converted": false,
+    "listings_used": [
+     "30695746555",
+     "31897484527",
+     "30572003349",
+     "32074491460",
+     "32349080971",
+     "30696552482"
+    ]
+   },
+   "needs_appraisal": false
+  },
+  {
+   "id": "B024",
+   "title": "Programming in ANSI C",
+   "country": "US",
+   "replacement_cost": {
+    "amount": 27.42,
+    "currency": "USD",
+    "source": "AbeBooks (median of 1 cheapest new softcover listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Programming+in+ANSI+C&an=E.+Balagurusamy&sortby=17&n=100121501&bi=s",
+    "retrieved_at": "2026-12-09T12:06:13+00:00",
+    "converted": false,
+    "listings_used": [
+     "32106757407"
+    ]
+   },
+   "used_value": {
+    "amount": 15.38,
+    "currency": "USD",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Programming+in+ANSI+C&an=E.+Balagurusamy&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:06:14+00:00",
+    "condition_assumed": "Good (median of 15 used copies graded fair, good, verygood)",
+    "converted": false,
+    "listings_used": [
+     "32326928900",
+     "31367047633",
+     "32033362070",
+     "32035295039",
+     "31941776079",
+     "32463498311",
+     "32544831208",
+     "32544823236",
+     "32427516419",
+     "32565069428",
+     "32475183366",
+     "32417986201",
+     "32521832950",
+     "32543007120",
+     "32573396051"
+    ]
+   },
+   "needs_appraisal": false
+  },
+  {
+   "id": "B025",
+   "title": "Mathematics",
+   "country": "US",
+   "replacement_cost": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "converted": false
+   },
+   "used_value": {
+    "amount": null,
+    "source": "",
+    "url": "",
+    "retrieved_at": "",
+    "condition_assumed": ""
+   },
+   "needs_appraisal": false
+  },
+  {
+   "id": "B026",
+   "title": "Heinemann Mathematics",
+   "country": "US",
+   "replacement_cost": {
+    "amount": 36.59,
+    "currency": "USD",
+    "source": "AbeBooks (median of 10 cheapest new softcover listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Heinemann+Mathematics&an=Scottish+Primary+Mathematics+Group&sortby=17&n=100121501&bi=s",
+    "retrieved_at": "2026-12-09T12:06:15+00:00",
+    "converted": false,
+    "listings_used": [
+     "1112352942",
+     "1112352940",
+     "19627804708",
+     "22777371802",
+     "19627791034",
+     "30105139536",
+     "30129027971",
+     "30108997797",
+     "30599331463",
+     "30113091002"
+    ]
+   },
+   "used_value": {
+    "amount": 4.96,
+    "currency": "USD",
+    "source": "AbeBooks (median of cheapest used listings, excl. shipping)",
+    "url": "https://www.abebooks.com/servlet/SearchResults?tn=Heinemann+Mathematics&an=Scottish+Primary+Mathematics+Group&sortby=17&n=100121503&bi=s",
+    "retrieved_at": "2026-12-09T12:06:16+00:00",
+    "condition_assumed": "Good (median of 8 used copies graded good, verygood)",
+    "converted": false,
+    "listings_used": [
+     "31890800638",
+     "22518161565",
+     "32222073190",
+     "30955053609",
+     "17865911887",
+     "32014479380",
+     "32251770601",
+     "32537015815"
+    ]
+   },
+   "needs_appraisal": false
+  }
+ ],
+ "corrections_applied": [
+  {
+   "t_s": 60.7,
+   "kind": "other",
+   "text": "No numbered markers available, sizes will be left for review."
+  }
+ ],
+ "run": {
+  "finished_at": "2026-12-09T12:13:31+00:00",
+  "pipeline_s": 374.7,
+  "keyframes": 118,
+  "chains": 13,
+  "cost_usd": 0.2865,
+  "stages": {
+   "books.detect": {
+    "calls": 79,
+    "latency_s": 470.8099999999999,
+    "cost_usd": 0.22741299999999995
+   },
+   "items.detect": {
+    "calls": 12,
+    "latency_s": 66.14999999999999,
+    "cost_usd": 0.0242
+   },
+   "room.corners": {
+    "calls": 2,
+    "latency_s": 10.129999999999999,
+    "cost_usd": 0.006149
+   },
+   "items.price_search": {
+    "calls": 25,
+    "latency_s": 465.94,
+    "cost_usd": 0.02872000000000001
+   }
+  }
+ },
+ "audit": {
+  "checks": 2568,
+  "disagreements": []
+ }
+}
