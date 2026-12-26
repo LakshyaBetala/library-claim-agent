@@ -1,5 +1,7 @@
 # Library Claim Agent
 
+[Architecture](ARCHITECTURE.md) · [Evaluation](eval/) · [Failure log](FAILURE_LOG.md) · [Recorded runs](sweeps/)
+
 **A live voice-and-camera insurance agent that inventories a home library in one walk.**
 The policyholder opens a page on their phone, talks to the agent, and pans across the room
 once. The agent directs the capture while they walk, the inventory fills in on screen, and a
@@ -19,7 +21,7 @@ priced or ranged; the room's areas are measured; and anything uncertain goes to 
 
 ---
 
-## Results on my room, honestly
+## Results from the recorded walkthrough
 
 The test room has **one wall cabinet with 31 books** (not the 60+ across two units the brief
 asks for; it is all the shelving I have) and 9 other objects, 17 × 12 × 9 ft. I had **no printer
